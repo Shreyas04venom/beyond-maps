@@ -2,7 +2,7 @@
 
 A heritage web app for 12 places in South Mumbai. It shows real photos, stories, audio guides and a live 3D map. The app works in English, Hindi and Marathi.
 
-Live app: https://beyond-maps-it9ov7.freebuff.site
+Live app: https://PS3.agnidev.me
 
 ## Places
 
