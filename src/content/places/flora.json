@@ -1,0 +1,88 @@
+{
+  "id": "flora",
+  "number": 6,
+  "category": "public",
+  "era": "1864",
+  "oldDate": "1904",
+  "lat": 18.9325,
+  "lng": 72.8317,
+  "area": { "en": "Fort · Hutatma Chowk", "hi": "फोर्ट · हुतात्मा चौक", "mr": "फोर्ट · हुतात्मा चौक" },
+  "name": {
+    "en": "Flora Fountain",
+    "hi": "फ़्लोरा फ़व्वारा",
+    "mr": "फ्लोरा कारंजे"
+  },
+  "tagline": {
+    "en": "A Roman goddess in the middle of a five-way crossing.",
+    "hi": "पाँच रास्तों के बीच खड़ी फूलों की रोमन देवी।",
+    "mr": "पाच रस्ते एकत्र येथे उभी फुलांची रोमन देवता."
+  },
+  "intro": {
+    "en": "Crowned by Flora, the Roman goddess of flowers and spring, this Portland stone fountain was built in 1864 where the Fort's Church Gate once stood.",
+    "hi": "फूलों और वसंत की रोमन देवी फ़्लोरा के नाम पर बना यह पोर्टलैंड पत्थर का फ़व्वारा 1864 में उस जगह बना, जहाँ कभी फोर्ट का चर्च गेट हुआ करता था।",
+    "mr": "फुले व वसंताची रोमन देवता फ्लोराच्या नावाने असलेले हे पोर्टलंड दगडाचे कारंजे १८६४ मध्ये तिथे बांधले गेले, जिथे कधी फोर्टचे चर्च गेट होते."
+  },
+  "significance": {
+    "en": "Richard Norman Shaw designed it and James Forsythe carved it. The Agri-Horticultural Society built it with a large gift from merchant Cursetjee Fardoonjee Parekh. In 1961 the square was renamed Hutatma Chowk to honour martyrs of the Samyukta Maharashtra movement.",
+    "hi": "रिचर्ड नॉर्मन शॉ ने इसका डिज़ाइन किया और जेम्स फ़ोर्सिथ ने मूर्तियाँ गढ़ीं। इसे एग्री-हॉर्टिकल्चरल सोसाइटी ने व्यापारी कुर्सेतजी फ़रदूनजी पारेख के बड़े दान से बनवाया। 1961 में चौक का नाम संयुक्त महाराष्ट्र आंदोलन के शहीदों के सम्मान में हुतात्मा चौक हुआ।",
+    "mr": "रिचर्ड नॉर्मन शॉ यांनी रचना केली आणि जेम्स फोर्सिथ यांनी मूर्ती घडवल्या. ॲग्री-हॉर्टिकल्चरल सोसायटीने व्यापारी कुरसेतजी फरदूनजी पारेख यांच्या मोठ्या देणगीतून ते उभारले. १९६१ मध्ये संयुक्त महाराष्ट्र चळवळीतील हुतात्म्यांच्या सन्मानार्थ चौकाचे नाव हुतात्मा चौक झाले."
+  },
+  "facts": {
+    "en": [
+      "The fountain was first meant to honour Governor Sir Bartle Frere and to stand in Victoria Gardens in Byculla.",
+      "Portland stone was brought from England, and four allegorical female figures stand at the corners.",
+      "Flora is the Roman goddess of flowers and spring; her statue crowns the fountain."
+    ],
+    "hi": [
+      "फ़व्वारा पहले गवर्नर सर बार्टल फ़्रेरे के सम्मान में बायकुला के विक्टोरिया गार्डन में लगाना तय था।",
+      "पोर्टलैंड पत्थर इंग्लैंड से लाया गया, और चारों कोनों पर चार रूपक मूर्तियाँ हैं।",
+      "फ़्लोरा फूलों और वसंत की रोमन देवी हैं; उनकी मूर्ति फ़व्वारे के शिखर पर है।"
+    ],
+    "mr": [
+      "कारंजे आधी गव्हर्नर सर बार्टल फ्रेर यांच्या सन्मानार्थ बायकुलाच्या व्हिक्टोरिया गार्डनमध्ये उभारायचे ठरले होते.",
+      "पोर्टलंड दगड इंग्लंडहून आणला गेला, आणि चारही कोपऱ्यांवर चार रूपक स्त्रीमूर्ती आहेत.",
+      "फ्लोरा फुले व वसंताची रोमन देवता आहे; तिची मूर्ती कारंज्याच्या माथ्यावर आहे."
+    ]
+  },
+  "timeline": [
+    {
+      "year": "1862",
+      "text": {
+        "en": "The old Fort walls are demolished and the city expands.",
+        "hi": "पुरानी फोर्ट की दीवारें गिराई जाती हैं और शहर फैलता है।",
+        "mr": "जुन्या फोर्टच्या भिंती पाडल्या जातात आणि शहर पसरते."
+      }
+    },
+    {
+      "year": "1864",
+      "text": {
+        "en": "Flora Fountain is completed at the site of the old Church Gate.",
+        "hi": "पुराने चर्च गेट की जगह फ़्लोरा फ़व्वारा पूरा होता है।",
+        "mr": "जुन्या चर्च गेटच्या जागी फ्लोरा कारंजे पूर्ण होते."
+      }
+    },
+    {
+      "year": "1961",
+      "text": {
+        "en": "The square is renamed Hutatma Chowk.",
+        "hi": "चौक का नाम हुतात्मा चौक होता है।",
+        "mr": "चौकाचे नाव हुतात्मा चौक होते."
+      }
+    }
+  ],
+  "audio": {
+    "en": "In the middle of five busy roads stands a Roman goddess. Flora, goddess of flowers and spring, crowns a fountain carved from Portland stone. It was completed in 1864 where the old Fort's Church Gate once stood, after the city walls were pulled down. Architect Richard Norman Shaw and sculptor James Forsythe gave it its shape. In 1961 the square was renamed Hutatma Chowk to honour martyrs of the Samyukta Maharashtra movement.",
+    "hi": "पाँच व्यस्त सड़कों के बीच एक रोमन देवी खड़ी हैं। फूलों और वसंत की देवी फ़्लोरा उस फ़व्वारे के ऊपर हैं, जो पोर्टलैंड पत्थर से तराशा गया है। शहर की दीवारें गिरने के बाद, पुराने फोर्ट के चर्च गेट की जगह यह 1864 में पूरा हुआ। वास्तुकार रिचर्ड नॉर्मन शॉ और मूर्तिकार जेम्स फ़ोर्सिथ ने इसे आकार दिया। 1961 में संयुक्त महाराष्ट्र आंदोलन के शहीदों के सम्मान में चौक का नाम हुतात्मा चौक हुआ।",
+    "mr": "पाच वर्दळीच्या रस्त्यांच्या मध्ये एक रोमन देवता उभी आहे. फुले व वसंताची देवता फ्लोरा त्या पोर्टलंड दगडात कोरलेल्या कारंज्यावर विराजमान आहे. शहराच्या भिंती पडल्यानंतर, जुन्या फोर्टच्या चर्च गेटच्या जागी ते १८६४ मध्ये पूर्ण झाले. वास्तुविशारद रिचर्ड नॉर्मन शॉ आणि शिल्पकार जेम्स फोर्सिथ यांनी त्याला आकार दिला. १९६१ मध्ये संयुक्त महाराष्ट्र चळवळीतील हुतात्म्यांच्या सन्मानार्थ चौकाचे नाव हुतात्मा चौक झाले."
+  },
+  "imgPos": { "now": "50% 38%", "old": "50% 50%" },
+  "sources": [
+    { "org": "Wikipedia", "title": "Flora Fountain", "url": "https://en.wikipedia.org/wiki/Flora_Fountain", "kind": "reference" },
+    { "org": "Live History India", "title": "Flora Fountain: Looking to the Future", "url": "https://www.livehistoryindia.com/story/monuments/flora-fountain-looking-to-the-future", "kind": "reference" },
+    { "org": "Exhibits@Jio Institute", "title": "Flora Fountain", "url": "https://exhibits.jioinstitute.edu.in/spotlight/flora-fountain", "kind": "archive" }
+  ],
+  "credits": {
+    "now": { "author": "A.Savin", "license": "Free Art License", "url": "https://commons.wikimedia.org/wiki/File:Mumbai_03-2016_72_Flora_Fountain.jpg" },
+    "old": { "author": "Jovianeye", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Flora_Fountain_1904.jpg" }
+  }
+}

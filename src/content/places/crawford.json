@@ -1,0 +1,88 @@
+{
+  "id": "crawford",
+  "number": 7,
+  "category": "market",
+  "era": "1869",
+  "oldDate": "1905",
+  "lat": 18.947,
+  "lng": 72.834,
+  "area": { "en": "Dhobi Talao", "hi": "धोबी तलाव", "mr": "धोबी तलाव" },
+  "name": {
+    "en": "Mahatma Jyotiba Phule Mandai (Crawford Market)",
+    "hi": "महात्मा ज्योतिबा फुले मंडई (क्रॉफर्ड मार्केट)",
+    "mr": "महात्मा ज्योतिबा फुले मंडई (क्रॉफर्ड मार्केट)"
+  },
+  "tagline": {
+    "en": "A Victorian market hall with an Indian village carved into its walls.",
+    "hi": "विक्टोरियन बाज़ार, जिसकी दीवारों पर भारतीय गाँव तराशा गया है।",
+    "mr": "व्हिक्टोरियन बाजार, ज्याच्या भिंतींवर भारतीय गाव कोरलेले आहे."
+  },
+  "intro": {
+    "en": "Opened in 1869, Crawford Market was Bombay's first planned municipal market. Today it is officially Mahatma Jyotiba Phule Mandai, but everyone still calls it Crawford.",
+    "hi": "1869 में खुला क्रॉफर्ड मार्केट बॉम्बे का पहला नियोजित नगरपालिका बाज़ार था। आज इसका सरकारी नाम महात्मा ज्योतिबा फुले मंडई है, पर सब इसे क्रॉफर्ड ही कहते हैं।",
+    "mr": "१८६९ मध्ये उघडलेले क्रॉफर्ड मार्केट बॉम्बेचे पहिले नियोजित महानगरपालिका बाजार होते. आज त्याचे अधिकृत नाव महात्मा ज्योतिबा फुले मंडई आहे, पण सर्वजण त्याला क्रॉफर्डच म्हणतात."
+  },
+  "significance": {
+    "en": "Sir William Emerson designed this blend of Gothic and Indian forms, using buff Kurla stone with red Bassein stone bands. The friezes above the doorways were made by John Lockwood Kipling, father of Rudyard Kipling, with students of the Sir J. J. School of Art.",
+    "hi": "सर विलियम एमर्सन ने इसे गॉथिक और भारतीय रूपों का मेल बनाया, जिसमें कुरला का पीला और वसई का लाल पत्थर लगा है। प्रवेश-द्वारों के ऊपर की नक्काशी रुडयार्ड किपलिंग के पिता जॉन लॉकवुड किपलिंग ने सर जे. जे. स्कूल ऑफ आर्ट के विद्यार्थियों के साथ बनाई।",
+    "mr": "सर विलियम एमर्सन यांनी गॉथिक व भारतीय रूपांचा संगम साकारला; त्यात कुरळ्याचा पिवळा व वसईचा लाल दगड वापरला आहे. प्रवेशद्वारांवरील कोरीव काम रुडयार्ड किपलिंग यांचे वडील जॉन लॉकवुड किपलिंग यांनी सर जे. जे. स्कूल ऑफ आर्टच्या विद्यार्थ्यांसोबत केले."
+  },
+  "facts": {
+    "en": [
+      "It was gifted to the city by Sir Cowasji Jehangir.",
+      "The stone friezes above the entrances show farmers, traders and market life from across India.",
+      "It was officially renamed Mahatma Jyotiba Phule Mandai in 2016."
+    ],
+    "hi": [
+      "यह सर कावसजी जहाँगीर की ओर से शहर को भेंट किया गया था।",
+      "प्रवेश-द्वारों के ऊपर पत्थर की पट्टियों में किसान, व्यापारी और बाज़ार की ज़िंदगी दिखाई गई है।",
+      "2016 में इसका सरकारी नाम महात्मा ज्योतिबा फुले मंडई रखा गया।"
+    ],
+    "mr": [
+      "सर कावसजी जहांगीर यांनी ते शहराला भेट दिले.",
+      "प्रवेशद्वारांवरील दगडी पट्ट्यांमध्ये शेतकरी, व्यापारी व बाजाराचे जीवन दिसते.",
+      "२०१६ मध्ये त्याचे अधिकृत नाव महात्मा ज्योतिबा फुले मंडई ठेवण्यात आले."
+    ]
+  },
+  "timeline": [
+    {
+      "year": "1865",
+      "text": {
+        "en": "Arthur Crawford becomes Bombay's first municipal commissioner.",
+        "hi": "आर्थर क्रॉफर्ड बॉम्बे के पहले नगरपालिका आयुक्त बनते हैं।",
+        "mr": "आर्थर क्रॉफर्ड बॉम्बेचे पहिले महानगरपालिका आयुक्त होतात."
+      }
+    },
+    {
+      "year": "1869",
+      "text": {
+        "en": "The market opens to the public.",
+        "hi": "बाज़ार आम लोगों के लिए खुलता है।",
+        "mr": "बाजार सर्वांसाठी उघडतो."
+      }
+    },
+    {
+      "year": "1996",
+      "text": {
+        "en": "Wholesale fruit traders move to Navi Mumbai.",
+        "hi": "फलों के थोक व्यापारी नवी मुंबई चले जाते हैं।",
+        "mr": "फळांचे घाऊक व्यापारी नवी मुंबईत सरकतात."
+      }
+    }
+  ],
+  "audio": {
+    "en": "Step inside and the air smells of fruit, flowers and spices. Crawford Market opened in 1869 as Bombay's first planned municipal market. Sir William Emerson designed the hall in buff stone and red bands. Above the doorways, friezes carved by John Lockwood Kipling and his art students show farmers and traders at work. It was a gift to the city from Sir Cowasji Jehangir. Today it is officially Mahatma Jyotiba Phule Mandai, but Mumbai still calls it Crawford.",
+    "hi": "अंदर कदम रखिए और हवा में फल, फूल और मसालों की खुशबू है। क्रॉफर्ड मार्केट 1869 में बॉम्बे के पहले नियोजित नगरपालिका बाज़ार के रूप में खुला। सर विलियम एमर्सन ने इस हॉल को पीले पत्थर और लाल पट्टियों में डिज़ाइन किया। द्वारों के ऊपर जॉन लॉकवुड किपलिंग और उनके कला-विद्यार्थियों की बनाई नक्काशी में किसान और व्यापारी दिखते हैं। यह सर कावसजी जहाँगीर की ओर से शहर को भेंट था। आज इसका सरकारी नाम महात्मा ज्योतिबा फुले मंडई है, पर मुंबई इसे क्रॉफर्ड ही कहती है।",
+    "mr": "आत पाऊल टाका आणि हवेत फळे, फुले व मसाल्यांचा सुगंध दरवळतो. क्रॉफर्ड मार्केट १८६९ मध्ये बॉम्बेचे पहिले नियोजित महानगरपालिका बाजार म्हणून उघडले. सर विलियम एमर्सन यांनी हा सभागृह पिवळ्या दगडात व लाल पट्ट्यांत रचले. दारांवर जॉन लॉकवुड किपलिंग व त्यांच्या कलाविद्यार्थ्यांनी कोरलेल्या पट्ट्यांमध्ये शेतकरी व व्यापारी दिसतात. सर कावसजी जहांगीर यांच्याकडून हे शहराला भेट होते. आज त्याचे अधिकृत नाव महात्मा ज्योतिबा फुले मंडई आहे, पण मुंबई त्याला क्रॉफर्डच म्हणते."
+  },
+  "imgPos": { "now": "55% 50%", "old": "50% 50%" },
+  "sources": [
+    { "org": "Wikipedia", "title": "Crawford Market", "url": "https://en.wikipedia.org/wiki/Crawford_Market", "kind": "reference" },
+    { "org": "The Victorian Web", "title": "Arthur Crawford Municipal Market, Mumbai, by Sir William Emerson", "url": "https://victorianweb.org/art/architecture/emerson/3.html", "kind": "reference" },
+    { "org": "Live History India", "title": "Bombay and the 'Other' Kipling", "url": "https://www.livehistoryindia.com/story/places/bombay-the-other-kipling", "kind": "reference" }
+  ],
+  "credits": {
+    "now": { "author": "Saarang Rajguru", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Mahatma_Jyotiba_Phule_Mandai.jpg" },
+    "old": { "author": "India Illustrated", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Crawford_Market_-_1905.jpeg" }
+  }
+}

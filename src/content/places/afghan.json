@@ -1,0 +1,93 @@
+{
+  "id": "afghan",
+  "number": 10,
+  "category": "sacred",
+  "era": "1858",
+  "oldDate": "c. 1880–90",
+  "lat": 18.9198,
+  "lng": 72.8253,
+  "area": { "en": "Colaba", "hi": "कोलाबा", "mr": "कुलाबा" },
+  "name": {
+    "en": "Afghan Church (Church of St John the Evangelist)",
+    "hi": "अफ़ग़ान चर्च (सेंट जॉन द इवैंजलिस्ट चर्च)",
+    "mr": "अफगाण चर्च (सेंट जॉन द इव्हँजेलिस्ट चर्च)"
+  },
+  "tagline": {
+    "en": "A memorial church for a war fought far away from Bombay.",
+    "hi": "बॉम्बे से बहुत दूर लड़े गए युद्ध की याद में बना स्मारक चर्च।",
+    "mr": "बॉम्बेवरून खूप दूर झालेल्या युद्धाच्या आठवणीत उभारलेले स्मारक चर्च."
+  },
+  "intro": {
+    "en": "Hidden in leafy Colaba, the Church of St John the Evangelist was built to remember British soldiers who died in the First Anglo-Afghan War, especially the retreat from Kabul in 1842.",
+    "hi": "कोलाबा के हरे-भरे कोने में छिपा चर्च ऑफ सेंट जॉन द इवैंजलिस्ट पहले आंग्ल-अफ़ग़ान युद्ध में मारे गए ब्रिटिश सैनिकों की याद में बना, खासकर 1842 में काबुल से पीछे हटने की त्रासदी की।",
+    "mr": "कुलाब्याच्या हिरव्यागार कोपऱ्यात लपलेले चर्च ऑफ सेंट जॉन द इव्हँजेलिस्ट पहिल्या इंग्रज-अफगाण युद्धात मारलेल्या ब्रिटिश सैनिकांच्या आठवणीत उभारले गेले, विशेषतः १८४२ मधील काबूलमधून माघारीच्या हृदयद्रावक घटनेच्या."
+  },
+  "significance": {
+    "en": "Henry Conybeare designed the Gothic Revival church. The foundation stone was laid in 1847 and the church was consecrated in 1858. Its tall spire, finished in 1865, once served as a beacon for ships entering the harbour. Memorials inside record soldiers from both Afghan wars.",
+    "hi": "हेनरी कॉनीबियर ने इस गॉथिक रिवाइवल चर्च को डिज़ाइन किया। नींव 1847 में पड़ी और 1858 में चर्च को प्रतिष्ठित किया गया। 1865 में पूरी हुई ऊँची मीनार बंदरगाह में आने वाले जहाज़ों के लिए पहचान बन गई। अंदर दोनों अफ़ग़ान युद्धों के सैनिकों की यादगारें हैं।",
+    "mr": "हेन्री कॉनीबियर यांनी हे गॉथिक रिव्हायवल चर्च रचले. पायाभरणी १८४७ मध्ये झाली आणि १८५८ मध्ये चर्चला पवित्र केले गेले. १८६५ मध्ये पूर्ण झालेला उंच कळस बंदरात येणाऱ्या जहाजांसाठी खुणा ठरला. आत दोन्ही अफगाण युद्धांतील सैनिकांच्या स्मारक नोंदी आहेत."
+  },
+  "facts": {
+    "en": [
+      "The church was consecrated on 7 January 1858.",
+      "Its spire, finished in 1865, rises about 60 metres and once served as a beacon for ships entering the harbour.",
+      "It is built of local Kurla basalt and white Porbandar stone, with rosewood pews inside."
+    ],
+    "hi": [
+      "चर्च 7 जनवरी 1858 को प्रतिष्ठित किया गया।",
+      "1865 में पूरी हुई इसकी मीनार लगभग 60 मीटर ऊँची है और कभी बंदरगाह में आते जहाज़ों के लिए पहचान का काम करती थी।",
+      "चर्च स्थानीय कुरला बेसाल्ट और सफेद पोरबंदर पत्थर से बना है, और अंदर रोज़वुड की बेंचें हैं।"
+    ],
+    "mr": [
+      "चर्च ७ जानेवारी १८५८ रोजी पवित्र करण्यात आले.",
+      "१८६५ मध्ये पूर्ण झालेला त्याचा कळस सुमारे ६० मीटर उंच आहे आणि कधी बंदरात येणाऱ्या जहाजांसाठी खुणा म्हणून काम करत होता.",
+      "चर्च स्थानिक कुरळा बेसाल्ट व पांढऱ्या पोरबंदर दगडात बांधले आहे, आणि आत रोझवुडच्या बाका आहेत."
+    ]
+  },
+  "timeline": [
+    {
+      "year": "1847",
+      "text": {
+        "en": "The foundation stone is laid on 4 December.",
+        "hi": "4 दिसंबर को नींव का पत्थर रखा जाता है।",
+        "mr": "४ डिसेंबरला पायाभरणी होते."
+      }
+    },
+    {
+      "year": "1858",
+      "text": {
+        "en": "The church is consecrated on 7 January.",
+        "hi": "7 जनवरी को चर्च प्रतिष्ठित होता है।",
+        "mr": "७ जानेवारीला चर्च पवित्र होते."
+      }
+    },
+    {
+      "year": "1865",
+      "text": {
+        "en": "Work on the spire is completed.",
+        "hi": "मीनार का काम पूरा होता है।",
+        "mr": "कळसाचे काम पूर्ण होते."
+      }
+    }
+  ],
+  "audio": {
+    "en": "Tucked into a quiet, leafy corner of Colaba stands a church built for a war far away. The Afghan Church, formally the Church of St John the Evangelist, remembers the British soldiers who died in the First Anglo-Afghan War, especially during the retreat from Kabul in 1842. The foundation stone was laid in 1847 and the church was consecrated in 1858. Its sixty-metre spire, finished in 1865, once guided ships into the harbour. Inside, memorials name soldiers from both Afghan wars.",
+    "hi": "कोलाबा के शांत, हरे-भरे कोने में एक ऐसा चर्च है जो बहुत दूर लड़े गए युद्ध की याद में बना। अफ़ग़ान चर्च, जिसका औपचारिक नाम चर्च ऑफ सेंट जॉन द इवैंजलिस्ट है, पहले आंग्ल-अफ़ग़ान युद्ध में मारे गए ब्रिटिश सैनिकों को याद करता है, खासकर 1842 में काबुल से पीछे हटने के दौरान। नींव 1847 में पड़ी और चर्च 1858 में प्रतिष्ठित हुआ। 1865 में पूरी हुई साठ मीटर की मीनार कभी बंदरगाह में जहाज़ों को रास्ता दिखाती थी। अंदर दोनों अफ़ग़ान युद्धों के सैनिकों के स्मारक हैं।",
+    "mr": "कुलाब्याच्या शांत, हिरव्यागार कोपऱ्यात एका दूरच्या युद्धासाठी बांधलेले चर्च उभे आहे. अफगाण चर्च, म्हणजे औपचारिकपणे चर्च ऑफ सेंट जॉन द इव्हँजेलिस्ट, पहिल्या इंग्रज-अफगाण युद्धात मारलेल्या ब्रिटिश सैनिकांची आठवण ठेवते, विशेषतः १८४२ मधील काबूलमधून माघारीच्या वेळी. पायाभरणी १८४७ मध्ये झाली आणि चर्च १८५८ मध्ये पवित्र झाले. १८६५ मध्ये पूर्ण झालेला साठ मीटरचा कळस कधी बंदरात जहाजांना वाट दाखवत होता. आत दोन्ही अफगाण युद्धांतील सैनिकांची स्मारके आहेत."
+  },
+  "imgPos": { "now": "28% 50%", "old": "50% 50%" },
+  "lensNote": {
+    "en": "The archival photograph shows the church interior around 1880–90; the present-day photograph shows the exterior and spire.",
+    "hi": "पुरानी तस्वीर 1880–90 के आसपास चर्च का भीतरी हिस्सा दिखाती है; आज की तस्वीर बाहरी हिस्सा और मीनार दिखाती है।",
+    "mr": "जुने छायाचित्र १८८०–९० च्या आसपास चर्चचा आतील भाग दाखवते; आजचे छायाचित्र बाहेरचा भाग व कळस दाखवते."
+  },
+  "sources": [
+    { "org": "Wikipedia", "title": "Afghan Church", "url": "https://en.wikipedia.org/wiki/Afghan_Church", "kind": "reference" },
+    { "org": "Live History India", "title": "A Mumbai Church and its 'Afghan' Connection", "url": "https://www.livehistoryindia.com/story/monuments/a-mumbai-church-and-its-afghan-connection", "kind": "reference" },
+    { "org": "TIFR: Bombay Pages", "title": "St. John the Evangelist (Afghan Church)", "url": "https://theory.tifr.res.in/bombay/architecture/building/afghan-church.html", "kind": "reference" }
+  ],
+  "credits": {
+    "now": { "author": "Rangan Datta Wiki", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Afghan_Church,_Mumbai.jpg" },
+    "old": { "author": "Col. James Henry Erskine Reid", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Afghan_Church,_Colaba,_Interior_view,_c.1880-90.jpg" }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "taj",
+  "number": 3,
+  "category": "architecture",
+  "era": "1903",
+  "oldDate": "1908",
+  "lat": 18.9217,
+  "lng": 72.8332,
+  "area": { "en": "Colaba", "hi": "कोलाबा", "mr": "कुलाबा" },
+  "name": {
+    "en": "The Taj Mahal Palace Hotel",
+    "hi": "ताज महल पैलेस होटल",
+    "mr": "ताज महल पॅलेस हॉटेल"
+  },
+  "tagline": {
+    "en": "A palace by the harbour, raised by a city's own ambition.",
+    "hi": "बंदरगाह के किनारे एक महल, शहर की अपनी ही महत्वाकांक्षा से बना।",
+    "mr": "बंदरावर उभा एक वाडा, शहराच्याच महत्त्वाकांक्षेतून उभारलेला."
+  },
+  "intro": {
+    "en": "Jamsetji Tata opened the Taj Mahal Palace Hotel in December 1903. Its red domes rose over Apollo Bunder as one of India's first great luxury hotels.",
+    "hi": "जमशेदजी टाटा ने दिसंबर 1903 में ताज महल पैलेस होटल खोला। इसके लाल गुंबद अपोलो बंदर पर भारत के पहले बड़े लक्ज़री होटलों में से एक बनकर उभे।",
+    "mr": "जमशेतजी टाटा यांनी डिसेंबर १९०३ मध्ये ताज महल पॅलेस हॉटेल सुरू केले. त्याचे लाल घुमट अपोलो बंदरावर भारतातील पहिल्या मोठ्या आलिशान हॉटेलांपैकी एक म्हणून उंचावले."
+  },
+  "significance": {
+    "en": "Indian architects Sitaram Khanderao Vaidya and D. N. Mirza drew the original plans, and W. A. Chambers completed the building after Vaidya's death. The hotel became a stage for the city's public life and, after the 2008 attacks, a symbol of Mumbai's resilience.",
+    "hi": "भारतीय वास्तुकार सीताराम खांडेराव वैद्य और डी. एन. मिर्ज़ा ने शुरुआती डिज़ाइन बनाया, और वैद्य के निधन के बाद डब्ल्यू. ए. चेम्बर्स ने इमारत पूरी की। होटल शहर के सार्वजनिक जीवन का मंच बना और 2008 के हमलों के बाद मुंबई की हिम्मत का प्रतीक।",
+    "mr": "भारतीय वास्तुविशारद सीताराम खांडेराव वैद्य आणि डी. एन. मिर्झा यांनी सुरुवातीची आराखडा तयार केली, आणि वैद्य यांच्या निधनानंतर डब्ल्यू. ए. चेंबर्स यांनी इमारत पूर्ण केली. हॉटेल शहराच्या सार्वजनिक जीवनाचा मंच बनले आणि २००८ च्या हल्ल्यांनंतर मुंबईच्या धैर्याचे प्रतीक ठरले."
+  },
+  "facts": {
+    "en": [
+      "It welcomed its first 17 guests on 16 December 1903.",
+      "The hotel was among the first buildings in Bombay to generate its own electricity, with an electric plant in the garden.",
+      "The popular story that Jamsetji Tata built the hotel after being refused entry to a whites-only hotel is disputed by historians, who often describe it as a civic gift to Bombay."
+    ],
+    "hi": [
+      "इसने 16 दिसंबर 1903 को अपने पहले 17 मेहमानों का स्वागत किया।",
+      "बॉम्बे की पहली इमारतों में यह भी थी जिन्होंने खुद बिजली बनाई; बगीचे में बिजलीघर लगा था।",
+      "यह लोकप्रिय कहानी कि जमशेदजी टाटा ने गोरों के होटल में प्रवेश न मिलने पर ताज बनवाया, इतिहासकारों में विवादित है। कई उसे बॉम्बे को दिया उपहार मानते हैं।"
+    ],
+    "mr": [
+      "१६ डिसेंबर १९०३ रोजी त्याने पहिल्या १७ पाहुण्यांचे स्वागत केले.",
+      "बॉम्बेमधील स्वतःची वीज निर्माण करणाऱ्या पहिल्या इमारतींपैकी हे एक होते; बागेत वीज प्रकल्प होता.",
+      "जमशेतजी टाटा यांनी गोऱ्यांच्या हॉटेलमध्ये प्रवेश नाकारल्याने ताज बांधले, ही लोकप्रिय कथा इतिहासकार विवादित मानतात; अनेकजण तिला बॉम्बेला दिलेली भेट मानतात."
+    ]
+  },
+  "timeline": [
+    {
+      "year": "1898",
+      "text": {
+        "en": "Construction begins at Apollo Bunder for Jamsetji Tata's hotel.",
+        "hi": "अपोलो बंदर पर जमशेदजी टाटा के होटल का निर्माण शुरू होता है।",
+        "mr": "अपोलो बंदरावर जमशेतजी टाटा यांच्या हॉटेलचे बांधकाम सुरू होते."
+      }
+    },
+    {
+      "year": "1903",
+      "text": {
+        "en": "The Taj opens its doors to its first 17 guests on 16 December.",
+        "hi": "16 दिसंबर को ताज अपने पहले 17 मेहमानों के लिए दरवाज़े खोलता है।",
+        "mr": "१६ डिसेंबरला ताज आपल्या पहिल्या १७ पाहुण्यांसाठी दारे उघडते."
+      }
+    },
+    {
+      "year": "2008",
+      "text": {
+        "en": "The hotel is attacked during the Mumbai terror attacks and later reopens as a symbol of the city's courage.",
+        "hi": "मुंबई हमलों के दौरान होटल पर हमला होता है; बाद में यह शहर की हिम्मत का प्रतीक बनकर फिर खुलता है।",
+        "mr": "मुंबई हल्ल्यांदरम्यान हॉटेलवर हल्ला होतो; नंतर ते शहराच्या धैर्याचे प्रतीक बनून पुन्हा उघडते."
+      }
+    }
+  ],
+  "audio": {
+    "en": "Look up from the harbour. The Taj Mahal Palace Hotel opened here in December 1903, the dream of industrialist Jamsetji Tata. Two Indian architects, Sitaram Khanderao Vaidya and D. N. Mirza, drew the first plans. The hotel welcomed seventeen guests on its first day and soon became the stage for Bombay's grandest gatherings. After the attacks of 2008, its red domes rose again and became a symbol of Mumbai's courage.",
+    "hi": "बंदरगाह से ऊपर देखिए। ताज महल पैलेस होटल दिसंबर 1903 में यहाँ खुला, उद्योगपति जमशेदजी टाटा का सपना। दो भारतीय वास्तुकारों, सीताराम खांडेराव वैद्य और डी. एन. मिर्ज़ा ने पहला नक्शा बनाया। पहले ही दिन होटल ने सत्रह मेहमानों का स्वागत किया और जल्द ही बॉम्बे के शानदार समारोहों का मंच बन गया। 2008 के हमलों के बाद इसके लाल गुंबद फिर उठे और मुंबई की हिम्मत का प्रतीक बने।",
+    "mr": "बंदरावरून वर पाहा. ताज महल पॅलेस हॉटेल डिसेंबर १९०३ मध्ये इथे उघडले, उद्योगपती जमशेतजी टाटा यांचे स्वप्न. दोन भारतीय वास्तुविशारदांनी, सीताराम खांडेराव वैद्य आणि डी. एन. मिर्झा यांनी पहिला आराखडा तयार केला. पहिल्याच दिवशी हॉटेलने सतरा पाहुण्यांचे स्वागत केले आणि लवकरच ते बॉम्बेच्या भव्य समारंभांचा मंच बनले. २००८ च्या हल्ल्यांनंतर त्याचे लाल घुमट पुन्हा उंचावले आणि मुंबईच्या धैर्याचे प्रतीक झाले."
+  },
+  "imgPos": { "now": "50% 55%", "old": "50% 45%" },
+  "sources": [
+    { "org": "Tata Group", "title": "IHCL: Taj timeline", "url": "https://www.tata.com/newsroom/heritage/ihcl-taj-timeline", "kind": "official" },
+    { "org": "Vogue India", "title": "10 things to know about the Taj Mahal Palace Hotel", "url": "https://www.vogue.in/content/10-things-know-about-taj-mahal-palace-hotel", "kind": "reference" },
+    { "org": "Encyclopaedia Britannica", "title": "Taj Mahal Palace Hotel", "url": "https://www.britannica.com/topic/Taj-Mahal-Palace-Hotel", "kind": "reference" }
+  ],
+  "credits": {
+    "now": { "author": "Joe Ravi", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_Palace_Hotel.jpg" },
+    "old": { "author": "Underwood & Underwood", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_Hotel,_Bombay_postcard_(1908).jpg" }
+  }
+}

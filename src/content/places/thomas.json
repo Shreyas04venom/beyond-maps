@@ -1,0 +1,88 @@
+{
+  "id": "thomas",
+  "number": 8,
+  "category": "sacred",
+  "era": "1718",
+  "oldDate": "1905",
+  "lat": 18.9329,
+  "lng": 72.8336,
+  "area": { "en": "Churchgate", "hi": "चर्चगेट", "mr": "चर्चगेट" },
+  "name": {
+    "en": "St. Thomas Cathedral",
+    "hi": "सेंट थॉमस कैथेड्रल",
+    "mr": "सेंट थॉमस कॅथेड्रल"
+  },
+  "tagline": {
+    "en": "The church that gave Churchgate its name, and Mumbai its zero point.",
+    "hi": "वह गिरजाघर जिसने चर्चगेट को नाम दिया और मुंबई को शून्य बिंदु।",
+    "mr": "चर्चगेटला नाव देणारे आणि मुंबईला शून्य बिंदू देणारे चर्च."
+  },
+  "intro": {
+    "en": "First opened for worship on Christmas Day 1718, St. Thomas Cathedral is the oldest Anglican church in Mumbai. The road to its gate gave the Churchgate district its name.",
+    "hi": "क्रिसमस के दिन 1718 में पहली बार खुला सेंट थॉमस कैथेड्रल मुंबई का सबसे पुराना एंग्लिकन चर्च है। इसके द्वार तक जाने वाली सड़क ने चर्चगेट इलाके को नाम दिया।",
+    "mr": "ख्रिसमसच्या दिवशी १७१८ मध्ये प्रथम उपासनेसाठी उघडलेले सेंट थॉमस कॅथेड्रल मुंबईतील सर्वात जुने ॲंग्लिकन चर्च आहे. त्याच्या दाराकडे जाणाऱ्या रस्त्याने चर्चगेट भागाला नाव मिळाले."
+  },
+  "significance": {
+    "en": "The church was planned as early as 1668, but money troubles and wars delayed it for decades. It became a cathedral in 1837 and its clock tower followed. For years, milestones on the city's main roads were measured from this spot, known as Mumbai's Zero Point.",
+    "hi": "चर्च की योजना 1668 में बनी, पर धन और युद्धों के कारण दशकों तक काम रुका रहा। 1837 में यह कैथेड्रल बना और फिर घंटी-मीनार जुड़ी। सालों तक शहर की मुख्य सड़कों के मील-पत्थर यहीं से नापे जाते थे; इस जगह को मुंबई का 'ज़ीरो पॉइंट' कहा जाता है।",
+    "mr": "चर्चची कल्पना १६६८ मध्ये आली, पण पैसा व युद्धांमुळे दशकानुदशके काम थांबले. १८३७ मध्ये ते कॅथेड्रल झाले आणि नंतर घड्याळ मनोरा जोडला गेला. अनेक वर्षे शहराच्या मुख्य रस्त्यांवरील मैलदगड इथून मोजले जात; या जागेला मुंबईचा 'झिरो पॉइंट' म्हणतात."
+  },
+  "facts": {
+    "en": [
+      "The Rev. Richard Cobbe revived the stalled project, and the first service was held on 25 December 1718.",
+      "It became a cathedral in 1837, and its clock tower was added later.",
+      "A plaque outside marks the Zero Point, from which 16 milestones once measured distances across the city."
+    ],
+    "hi": [
+      "रेव्हरेंड रिचर्ड कॉब ने रुका हुआ काम फिर शुरू किया, और पहली प्रार्थना 25 दिसंबर 1718 को हुई।",
+      "1837 में यह कैथेड्रल बना, और घंटी-मीनार बाद में जोड़ी गई।",
+      "बाहर लगी पट्टिका 'ज़ीरो पॉइंट' दिखाती है, जहाँ से 16 मील-पत्थरों द्वारा शहर की दूरियाँ नापी जाती थीं।"
+    ],
+    "mr": [
+      "रेव्हरंड रिचर्ड कॉब यांनी थांबलेले काम पुन्हा सुरू केले, आणि पहिली प्रार्थना २५ डिसेंबर १७१८ रोजी झाली.",
+      "१८३७ मध्ये ते कॅथेड्रल झाले, आणि घड्याळ मनोरा नंतर जोडला गेला.",
+      "बाहेरची पट्टिका 'झिरो पॉइंट' दाखवते; तिथून १६ मैलदगडांद्वारे शहरातील अंतर मोजले जात असे."
+    ]
+  },
+  "timeline": [
+    {
+      "year": "1676",
+      "text": {
+        "en": "The first foundation stone is laid.",
+        "hi": "पहला नींव-पत्थर रखा जाता है।",
+        "mr": "पहिली पायाभरणी होते."
+      }
+    },
+    {
+      "year": "1718",
+      "text": {
+        "en": "The church opens for worship on Christmas Day.",
+        "hi": "क्रिसमस के दिन चर्च प्रार्थना के लिए खुलता है।",
+        "mr": "ख्रिसमसच्या दिवशी चर्च उपासनेसाठी उघडते."
+      }
+    },
+    {
+      "year": "1837",
+      "text": {
+        "en": "St. Thomas becomes the cathedral of Bombay.",
+        "hi": "सेंट थॉमस बॉम्बे का कैथेड्रल बनता है।",
+        "mr": "सेंट थॉमस बॉम्बेचे कॅथेड्रल होते."
+      }
+    }
+  ],
+  "audio": {
+    "en": "Tucked among the office buildings of Fort is the church that gave Churchgate its name. St. Thomas Cathedral first opened for worship on Christmas Day in 1718. Its foundation stone had been laid back in 1676, but wars and money troubles delayed the work for decades. The church became a cathedral in 1837, and its clock tower rose above the street. For years, milestones across Bombay were measured from this doorway, the city's Zero Point.",
+    "hi": "फोर्ट की दफ़्तरों वाली इमारतों के बीच छिपा है वह चर्च जिसने चर्चगेट को नाम दिया। सेंट थॉमस कैथेड्रल पहली बार 1718 में क्रिसमस के दिन प्रार्थना के लिए खुला। इसकी नींव 1676 में रखी गई थी, पर युद्धों और पैसे की कमी ने काम को दशकों तक रोके रखा। 1837 में यह कैथेड्रल बना और इसकी घंटी-मीनार सड़क के ऊपर उठी। सालों तक बॉम्बे की सड़कों के मील-पत्थर इसी द्वार से नापे जाते थे, जिसे शहर का 'ज़ीरो पॉइंट' कहा जाता है।",
+    "mr": "फोर्टच्या कार्यालयीन इमारतींमध्ये लपलेले आहे ते चर्च, ज्याने चर्चगेटला नाव दिले. सेंट थॉमस कॅथेड्रल प्रथम १७१८ मध्ये ख्रिसमसच्या दिवशी उपासनेसाठी उघडले. त्याची पायाभरणी १६७६ मध्ये झाली होती, पण युद्धे व पैशाच्या अडचणींनी काम दशकानुदशके थांबवले. १८३७ मध्ये ते कॅथेड्रल झाले आणि त्याचा घड्याळ मनोरा रस्त्यावर उंचावला. अनेक वर्षे बॉम्बेच्या रस्त्यांवरील मैलदगड याच दारापासून मोजले जात, ज्याला शहराचा 'झिरो पॉइंट' म्हणतात."
+  },
+  "imgPos": { "now": "50% 32%", "old": "50% 50%" },
+  "sources": [
+    { "org": "St. Thomas Cathedral", "title": "History", "url": "https://www.stthomascathedralmumbai.com/site/viewPage/7", "kind": "official" },
+    { "org": "Frontline", "title": "St Thomas' Cathedral: A chapter in Mumbai's history", "url": "https://frontline.thehindu.com/arts-and-culture/heritage/article30441685.ece", "kind": "reference" },
+    { "org": "The Victorian Web", "title": "St Thomas's Cathedral, Mumbai", "url": "https://victorianweb.org/history/empire/india/bombay/11.html", "kind": "reference" }
+  ],
+  "credits": {
+    "now": { "author": "Aw1805", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:St._Thomas_Cathedral,_Mumbai.jpg" },
+    "old": { "author": "India Illustrated", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:St._Thomas%27_Cathedral_1905.jpeg" }
+  }
+}

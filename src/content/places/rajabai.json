@@ -1,0 +1,88 @@
+{
+  "id": "rajabai",
+  "number": 5,
+  "category": "architecture",
+  "era": "1878",
+  "oldDate": "c. 1905",
+  "lat": 18.9296,
+  "lng": 72.83,
+  "area": { "en": "Fort", "hi": "फोर्ट", "mr": "फोर्ट" },
+  "name": {
+    "en": "Rajabai Clock Tower",
+    "hi": "राजाबाई क्लॉक टॉवर",
+    "mr": "राजाबाई घड्याळ मनोरा"
+  },
+  "tagline": {
+    "en": "A son's gift to his mother, heard across the city.",
+    "hi": "माँ को दिया बेटे का तोहफ़ा, जिसकी गूँज पूरे शहर में सुनाई देती है।",
+    "mr": "आईला दिलेली मुलाची भेट, जिचा आवाज संपल्या शहरात ऐकू येतो."
+  },
+  "intro": {
+    "en": "Rajabai Clock Tower rises 85 metres above the University of Mumbai's Fort campus. Financier Premchand Roychand paid for it and named it after his mother, Rajabai.",
+    "hi": "राजाबाई क्लॉक टॉवर मुंबई विश्वविद्यालय के फोर्ट परिसर से 85 मीटर ऊपर उठता है। व्यापारी प्रेमचंद रॉयचंद ने इसे बनवाया और अपनी माँ राजाबाई के नाम पर रखा।",
+    "mr": "राजाबाई घड्याळ मनोरा मुंबई विद्यापीठाच्या फोर्ट परिसरावर ८५ मीटर उंच उभा आहे. व्यापारी प्रेमचंद रॉयचंद यांनी तो बांधला आणि आपल्या आई राजाबाईंच्या नावाने ठेवला."
+  },
+  "significance": {
+    "en": "Designed by Sir George Gilbert Scott and completed in 1878, it was modelled loosely on London's Big Ben. Part of the Victorian Gothic ensemble inscribed by UNESCO in 2018, it was once the tallest structure in Mumbai.",
+    "hi": "सर जॉर्ज गिल्बर्ट स्कॉट द्वारा डिज़ाइन किया गया और 1878 में पूरा हुआ, यह लंदन के बिग बेन से प्रेरित था। 2018 में यूनेस्को की विश्व धरोहर सूची में शामिल विक्टोरियन गॉथिक समूह का हिस्सा यह टावर कभी मुंबई की सबसे ऊँची इमारत था।",
+    "mr": "सर जॉर्ज गिल्बर्ट स्कॉट यांनी रचलेला आणि १८७८ मध्ये पूर्ण झालेला हा मनोरा लंडनच्या बिग बेनवरून प्रेरित होता. २०१८ मध्ये युनेस्कोच्या जागतिक वारसा यादीत समाविष्ट व्हिक्टोरियन गॉथिक समूहाचा भाग असलेला हा मनोरा कधीकाळी मुंबईतील सर्वात उंच रचना होता."
+  },
+  "facts": {
+    "en": [
+      "Financier Premchand Roychand was one of the brokers behind the founding of the Bombay Stock Exchange in 1875.",
+      "The tower stands about 85 metres (280 feet) tall and was restored in the 2010s.",
+      "Legend says Roychand wanted the chimes to help his blind mother keep track of time, but this story is not documented."
+    ],
+    "hi": [
+      "वित्तकार प्रेमचंद रॉयचंद 1875 में बॉम्बे स्टॉक एक्सचेंज की स्थापना करने वाले दलालों में से एक थे।",
+      "यह टावर लगभग 85 मीटर (280 फीट) ऊँचा है और 2010 के दशक में इसका जीर्णोद्धार हुआ।",
+      "कहा जाता है कि रॉयचंद चाहते थे कि घंटे की आवाज़ से उनकी नेत्रहीन माँ को समय का पता चले, पर यह कहानी प्रमाणित नहीं है।"
+    ],
+    "mr": [
+      "वित्तकार प्रेमचंद रॉयचंद १८७५ मध्ये बॉम्बे स्टॉक एक्सचेंजच्या स्थापनेमागील दलालांपैकी एक होते.",
+      "हा मनोरा सुमारे ८५ मीटर (२८० फूट) उंच आहे आणि २०१० च्या दशकात त्याचा जीर्णोद्धार झाला.",
+      "रॉयचंद यांना घंटेच्या आवाजातून आपल्या दृष्टिहीन आईला वेळ कळावा असे वाटत होते, असे म्हणतात; पण ही कथा प्रमाणित नाही."
+    ]
+  },
+  "timeline": [
+    {
+      "year": "1869",
+      "text": {
+        "en": "The foundation stone is laid on 1 March.",
+        "hi": "1 मार्च को नींव का पत्थर रखा जाता है।",
+        "mr": "१ मार्चला पायाभरणी होते."
+      }
+    },
+    {
+      "year": "1878",
+      "text": {
+        "en": "The tower is completed in November.",
+        "hi": "नवंबर में टावर पूरा होता है।",
+        "mr": "नोव्हेंबरमध्ये मनोरा पूर्ण होतो."
+      }
+    },
+    {
+      "year": "2018",
+      "text": {
+        "en": "It becomes part of a UNESCO World Heritage Site.",
+        "hi": "यह यूनेस्को विश्व धरोहर स्थल का हिस्सा बनता है।",
+        "mr": "ते युनेस्को जागतिक वारसा स्थळाचा भाग बनते."
+      }
+    }
+  ],
+  "audio": {
+    "en": "Above the Fort campus of the University of Mumbai, the Rajabai Clock Tower has told the time since 1878. Financier Premchand Roychand paid for it and named it after his mother, Rajabai. Sir George Gilbert Scott designed the tower, drawing loosely on London's Big Ben. At eighty-five metres, it was once the tallest structure in the city. Part of the Victorian Gothic ensemble, it joined the UNESCO World Heritage list in 2018.",
+    "hi": "मुंबई विश्वविद्यालय के फोर्ट परिसर के ऊपर राजाबाई क्लॉक टॉवर 1878 से समय बता रहा है। व्यापारी प्रेमचंद रॉयचंद ने इसके लिए धन दिया और अपनी माँ राजाबाई का नाम दिया। सर जॉर्ज गिल्बर्ट स्कॉट ने लंदन के बिग बेन से प्रेरणा लेकर इसकी रचना की। पचासी मीटर की ऊँचाई पर यह कभी शहर की सबसे ऊँची संरचना था। विक्टोरियन गॉथिक समूह का हिस्सा बनकर यह 2018 में यूनेस्को की विश्व धरोहर सूची में शामिल हुआ।",
+    "mr": "मुंबई विद्यापीठाच्या फोर्ट परिसरावर राजाबाई घड्याळ मनोरा १८७८ पासून वेळ सांगत आहे. व्यापारी प्रेमचंद रॉयचंद यांनी त्यासाठी पैसा दिला आणि आपल्या आई राजाबाईंचे नाव दिले. सर जॉर्ज गिल्बर्ट स्कॉट यांनी लंडनच्या बिग बेनवरून प्रेरणा घेऊन त्याची रचना केली. पंच्याऐंशी मीटर उंचीवर तो कधीकाळी शहरातील सर्वात उंच रचना होता. व्हिक्टोरियन गॉथिक समूहाचा भाग म्हणून तो २०१८ मध्ये युनेस्कोच्या जागतिक वारसा यादीत सामील झाला."
+  },
+  "imgPos": { "now": "50% 36%", "old": "50% 55%" },
+  "sources": [
+    { "org": "The Scott Family", "title": "Rajabai Clock Tower, Mumbai", "url": "https://gilbertscott.org/buildings/rajabai-clock-tower", "kind": "reference" },
+    { "org": "Wikipedia", "title": "Rajabai Clock Tower", "url": "https://en.wikipedia.org/wiki/Rajabai_Clock_Tower", "kind": "reference" },
+    { "org": "Tata Consultancy Services", "title": "TCS restores the Rajabai Clock Tower and Library", "url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-restores-iconic-rajabai-clock-tower-library", "kind": "reference" }
+  ],
+  "credits": {
+    "now": { "author": "A.Savin", "license": "Free Art License", "url": "https://commons.wikimedia.org/wiki/File:Mumbai_03-2016_39_University.jpg" },
+    "old": { "author": "University of Houston Digital Library", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Bombay_University_Hall_Rajabai_Tower.jpg" }
+  }
+}

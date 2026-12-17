@@ -1,0 +1,88 @@
+{
+  "id": "sassoonDock",
+  "number": 11,
+  "category": "market",
+  "era": "1875",
+  "oldDate": "1998",
+  "lat": 18.9116,
+  "lng": 72.8261,
+  "area": { "en": "Colaba", "hi": "कोलाबा", "mr": "कुलाबा" },
+  "name": {
+    "en": "Sassoon Dock",
+    "hi": "ससून डॉक",
+    "mr": "ससून डॉक"
+  },
+  "tagline": {
+    "en": "The dock that turned a harbour into a fish market.",
+    "hi": "वह गोदी जिसने बंदरगाह को मछली बाज़ार बना दिया।",
+    "mr": "बंदराला माशांचे बाजार बनवणारे गोदी."
+  },
+  "intro": {
+    "en": "Opened on 8 June 1875, Sassoon Dock was Bombay's first wet dock. Built by David Sassoon & Co. on reclaimed land in Colaba, it later became the city's great wholesale fish market.",
+    "hi": "8 जून 1875 को खुला ससून डॉक बॉम्बे की पहली वेट डॉक थी। डेविड ससून एंड कंपनी ने कोलाबा में बनी नई ज़मीन पर इसे बनाया, और आगे चलकर यह शहर का बड़ा मछली थोक बाज़ार बना।",
+    "mr": "८ जून १८७५ रोजी उघडलेले ससून डॉक बॉम्बेचे पहिले वेट डॉक होते. डेव्हिड ससून अँड कंपनीने कुलाब्यातील भराव जमिनीवर ते उभारले, आणि पुढे ते शहराचे मोठे घाऊक मासे बाजार बनले."
+  },
+  "significance": {
+    "en": "Dug out of rock to shelter sailing ships, the dock helped Bombay handle growing trade after the Suez Canal opened in 1869. Today Koli fishing families, ice sellers and auctioneers fill its lanes before dawn. Street-art festivals in recent years have added colour to its old walls.",
+    "hi": "नाविक जहाज़ों को सुरक्षित रखने के लिए चट्टान काटकर बनाई गई इस गोदी ने 1869 में स्वेज़ नहर खुलने के बाद बढ़ते व्यापार को संभालने में बॉम्बे की मदद की। आज भी सुबह-सुबह कोली मछुआरे, बर्फ़ विक्रेता और नीलामी करने वाले इसकी गलियों को भर देते हैं। हाल के सालों में स्ट्रीट-आर्ट त्योहारों ने इसकी पुरानी दीवारों में रंग भरे हैं।",
+    "mr": "नाविक जहाजांना सुरक्षित ठेवण्यासाठी खडक कापून बनवलेल्या या गोदीने १८६९ मध्ये स्वेझ कालवा उघडल्यानंतर वाढत्या व्यापारात बॉम्बेला मदत केली. आजही पहाटे कोळी मच्छीमार, बर्फ विक्रेते व लिलाव करणारे त्याच्या गल्ल्या भरून टाकतात. अलिकडच्या वर्षांतील स्ट्रीट-आर्ट महोत्सवांनी त्याच्या जुन्या भिंतींना रंग दिले आहेत."
+  },
+  "facts": {
+    "en": [
+      "It was formally inaugurated on 8 June 1875, with four berths for sailing vessels.",
+      "It was the first wet dock built in Bombay and is one of the few working docks in the city open to the public.",
+      "In recent years, murals and installations from the Sassoon Dock Art Project have brought a new audience to the old docks."
+    ],
+    "hi": [
+      "इसका औपचारिक उद्घाटन 8 जून 1875 को हुआ, और इसमें पाल-नावों के लिए चार बर्थ थे।",
+      "यह बॉम्बे की पहली वेट डॉक थी और शहर की उन गिनी-चुनी कामकाजी गोदियों में है जो आम लोगों के लिए खुली हैं।",
+      "हाल के सालों में ससून डॉक आर्ट प्रोजेक्ट के भित्तिचित्रों और कलाकृतियों ने पुरानी गोदी पर नई भीड़ लाई है।"
+    ],
+    "mr": [
+      "त्याचे औपचारिक उद्घाटन ८ जून १८७५ रोजी झाले, आणि त्यात शिडी नावांसाठी चार बर्थ होते.",
+      "ते बॉम्बेचे पहिले वेट डॉक होते आणि शहरातील सार्वजनिकरित्या खुल्या असलेल्या मोजक्या कार्यरत गोदींपैकी एक आहे.",
+      "अलिकडच्या वर्षांत ससून डॉक आर्ट प्रोजेक्टच्या भित्तिचित्रांनी व कलाकृतींनी जुन्या गोदीवर नवे प्रेक्षक आणले आहेत."
+    ]
+  },
+  "timeline": [
+    {
+      "year": "1869",
+      "text": {
+        "en": "The Suez Canal opens and Bombay's sea trade grows.",
+        "hi": "स्वेज़ नहर खुलती है और बॉम्बे का समुद्री व्यापार बढ़ता है।",
+        "mr": "स्वेझ कालवा उघडतो आणि बॉम्बेचा सामुद्रिक व्यापार वाढतो."
+      }
+    },
+    {
+      "year": "1875",
+      "text": {
+        "en": "Sassoon Dock is inaugurated on 8 June.",
+        "hi": "8 जून को ससून डॉक का उद्घाटन होता है।",
+        "mr": "८ जूनला ससून डॉकचे उद्घाटन होते."
+      }
+    },
+    {
+      "year": "Now",
+      "text": {
+        "en": "The docks remain one of Mumbai's largest wholesale fish markets.",
+        "hi": "यह गोदी आज भी मुंबई के सबसे बड़े मछली थोक बाज़ारों में से एक है।",
+        "mr": "ही गोदी आजही मुंबईतील सर्वात मोठ्या घाऊक मासे बाजारांपैकी एक आहे."
+      }
+    }
+  ],
+  "audio": {
+    "en": "Before dawn, the lanes of Sassoon Dock are already loud with ice, boats and bargaining. Opened in 1875, this was Bombay's first wet dock, cut out of rock to shelter sailing ships. David Sassoon and Company built it on reclaimed land in Colaba. After the Suez Canal opened, the harbour became busier, and the dock helped Bombay grow as a port. Today it is best known as a wholesale fish market, where Koli fishing families have worked for generations.",
+    "hi": "सुबह होने से पहले ही ससून डॉक की गलियाँ बर्फ़, नावों और मोलभाव से गूँज रही होती हैं। 1875 में खुली यह बॉम्बे की पहली वेट डॉक थी, जिसे पाल-नावों को सुरक्षित रखने के लिए चट्टान काटकर बनाया गया। डेविड ससून एंड कंपनी ने इसे कोलाबा की नई ज़मीन पर बनाया। स्वेज़ नहर खुलने के बाद बंदरगाह व्यस्त हुआ और इस गोदी ने बॉम्बे को बंदरगाह शहर के रूप में बढ़ने में मदद की। आज यह मछली थोक बाज़ार के लिए जानी जाती है, जहाँ कोली मछुआरा परिवार पीढ़ियों से काम कर रहे हैं।",
+    "mr": "पहाटे होण्याआधीच ससून डॉकच्या गल्ल्या बर्फ, नावा आणि घासाघीसने दणाणत असतात. १८७५ मध्ये उघडलेले हे बॉम्बेचे पहिले वेट डॉक होते, ते शिडी नावांना आसरा देण्यासाठी खडक कापून बनवले होते. डेव्हिड ससून अँड कंपनीने ते कुलाब्यातील भराव जमिनीवर उभारले. स्वेझ कालवा उघडल्यावर बंदर गजबजले आणि या गोदीने बॉम्बेला बंदर शहर म्हणून वाढण्यास मदत केली. आज ते घाऊक मासे बाजारासाठी ओळखले जाते, जिथे कोळी मच्छीमार कुटुंबे पिढ्यानपिढ्या काम करत आहेत."
+  },
+  "imgPos": { "now": "50% 50%", "old": "50% 50%" },
+  "sources": [
+    { "org": "Mumbai Port Authority", "title": "History", "url": "https://www.mumbaiport.gov.in/show_content.php?lang=1&level=1&lid=56&ls_id=1042", "kind": "official" },
+    { "org": "Maritime History Society", "title": "The Sassoon Dock Story", "url": "https://mhsindia.org/all/the-sassoon-dock-story/209980", "kind": "reference" },
+    { "org": "Wikipedia", "title": "Sassoon Docks", "url": "https://en.wikipedia.org/wiki/Sassoon_Docks", "kind": "reference" }
+  ],
+  "credits": {
+    "now": { "author": "Ingo Mehling", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Mumbai_-_Sassoon_Dock_Entrance.jpg" },
+    "old": { "author": "James Chaisty", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Sassoon_Dock_Entrance.jpg" }
+  }
+}

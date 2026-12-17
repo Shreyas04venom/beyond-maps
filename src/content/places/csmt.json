@@ -1,0 +1,88 @@
+{
+  "id": "csmt",
+  "number": 1,
+  "category": "monument",
+  "era": "1888",
+  "oldDate": "c. 1910",
+  "lat": 18.9402,
+  "lng": 72.8356,
+  "area": { "en": "Fort", "hi": "फोर्ट", "mr": "फोर्ट" },
+  "name": {
+    "en": "Chhatrapati Shivaji Maharaj Terminus",
+    "hi": "छत्रपती शिवाजी महाराज टर्मिनस",
+    "mr": "छत्रपती शिवाजी महाराज टर्मिनस"
+  },
+  "tagline": {
+    "en": "The railway station that looks like a cathedral.",
+    "hi": "रेलवे स्टेशन जो एक गिरजाघर जैसा दिखता है।",
+    "mr": "एक कॅथेड्रलसारखे दिसणारे रेल्वे स्टेशन."
+  },
+  "intro": {
+    "en": "Built as Victoria Terminus, this 1888 railway station turned a working port into a 'Gothic city'. Trains still leave beneath its carved stone dome.",
+    "hi": "विक्टोरिया टर्मिनस के रूप में बना यह 1888 का रेलवे स्टेशन एक बंदरगाह शहर को 'गॉथिक सिटी' बना गया। आज भी नक्काशीदार पत्थर के गुंबद के नीचे से ट्रेनें निकलती हैं।",
+    "mr": "व्हिक्टोरिया टर्मिनस म्हणून बांधलेले हे १८८८ चे रेल्वे स्टेशन एका बंदर शहराला 'गॉथिक सिटी'चे रूप देत गेले. कोरीव दगडी घुमटाखालून आजही रेल्वे धावतात."
+  },
+  "significance": {
+    "en": "Designed by Frederick William Stevens with Indian engineers and craftsmen, it mixes High Victorian Gothic with Indian palace forms. UNESCO made it a World Heritage Site in 2004, and it remains one of India's busiest railway terminals.",
+    "hi": "फ्रेडरिक विलियम स्टीवंस ने भारतीय इंजीनियरों और कारीगरों के साथ इसे डिज़ाइन किया। इसमें हाई विक्टोरियन गॉथिक शैली और भारतीय महल जैसे रूप मिलते हैं। 2004 में यूनेस्को ने इसे विश्व धरोहर बनाया, और यह आज भी भारत के सबसे व्यस्त रेलवे स्टेशनों में से एक है।",
+    "mr": "फ्रेडरिक विल्यम स्टीव्हन्सने भारतीय अभियंते व कारागिरांसोबत याची रचना केली. हाय व्हिक्टोरियन गॉथिक शैली व भारतीय राजवाड्यांची रचना यात एकत्र आली. २००४ मध्ये युनेस्कोने याला जागतिक वारसा स्थळ घोषित केले, आणि आजही ते भारतातील सर्वात गर्दीच्या रेल्वे स्थानकांपैकी एक आहे."
+  },
+  "facts": {
+    "en": [
+      "The station was renamed Chhatrapati Shivaji Terminus in 1996 and Chhatrapati Shivaji Maharaj Terminus in 2017.",
+      "Construction began in 1878 and took about ten years.",
+      "Its stone carvings include animals, birds and human figures made by students of the Sir J. J. School of Art."
+    ],
+    "hi": [
+      "1996 में इसका नाम छत्रपती शिवाजी टर्मिनस और 2017 में छत्रपती शिवाजी महाराज टर्मिनस हुआ।",
+      "निर्माण 1878 में शुरू हुआ और लगभग दस साल लगे।",
+      "पत्थर की नक्काशी में जानवर, पक्षी और मानव आकृतियाँ हैं, जिन्हें सर जे. जे. स्कूल ऑफ आर्ट के विद्यार्थियों ने गढ़ा।"
+    ],
+    "mr": [
+      "१९९६ मध्ये याचे नाव छत्रपती शिवाजी टर्मिनस आणि २०१७ मध्ये छत्रपती शिवाजी महाराज टर्मिनस झाले.",
+      "१८७८ मध्ये बांधकाम सुरू झाले आणि सुमारे दहा वर्षे लागली.",
+      "दगडी कोरीव कामात प्राणी, पक्षी व मानवाकृती आहेत; त्या सर जे. जे. स्कूल ऑफ आर्टच्या विद्यार्थ्यांनी घडवल्या."
+    ]
+  },
+  "timeline": [
+    {
+      "year": "1853",
+      "text": {
+        "en": "India's first passenger train runs from Bori Bunder to Thane.",
+        "hi": "भारत की पहली यात्री ट्रेन बोरी बंदर से ठाणे तक चलती है।",
+        "mr": "भारतातील पहिली प्रवासी रेल्वे बोरी बंदर ते ठाणे धावते."
+      }
+    },
+    {
+      "year": "1888",
+      "text": {
+        "en": "Victoria Terminus opens after ten years of construction.",
+        "hi": "दस साल के निर्माण के बाद विक्टोरिया टर्मिनस खुलता है।",
+        "mr": "दहा वर्षांच्या बांधकामानंतर व्हिक्टोरिया टर्मिनस सुरू होते."
+      }
+    },
+    {
+      "year": "2004",
+      "text": {
+        "en": "UNESCO inscribes it as a World Heritage Site.",
+        "hi": "यूनेस्को इसे विश्व धरोहर स्थल घोषित करता है।",
+        "mr": "युनेस्को त्याला जागतिक वारसा स्थळ म्हणून घोषित करते."
+      }
+    }
+  ],
+  "audio": {
+    "en": "Stand at the edge of the street and look up. Chhatrapati Shivaji Maharaj Terminus was built as Victoria Terminus in 1888. Its stone dome, spires and carved animals were meant to announce Bombay as a great port city. Architect Frederick William Stevens worked with Indian engineers and craftsmen to blend Gothic and Indian forms. UNESCO listed it in 2004, yet it was never a museum piece. Trains still leave from here every few minutes.",
+    "hi": "सड़क के किनारे खड़े होकर ऊपर देखिए। छत्रपती शिवाजी महाराज टर्मिनस 1888 में विक्टोरिया टर्मिनस के नाम से बना। इसका पत्थर का गुंबद, मीनारें और नक्काशी बताती हैं कि बॉम्बे एक बड़ा बंदरगाह शहर है। वास्तुकार फ्रेडरिक विलियम स्टीवंस ने भारतीय इंजीनियरों और कारीगरों के साथ गॉथिक और भारतीय शैली मिलाई। 2004 में यूनेस्को ने इसे विश्व धरोहर घोषित किया। फिर भी यह संग्रहालय नहीं है; यहाँ हर कुछ मिनट में ट्रेनें निकलती हैं।",
+    "mr": "रस्त्याच्या कडेला उभे राहून वर पाहा. छत्रपती शिवाजी महाराज टर्मिनस १८८८ मध्ये व्हिक्टोरिया टर्मिनसच्या नावाने बांधले गेले. त्याचा दगडी घुमट, कळस आणि कोरीव प्राणी बॉम्बे हे मोठे बंदर शहर असल्याचे सांगतात. वास्तुविशारद फ्रेडरिक विल्यम स्टीव्हन्सने भारतीय अभियंते व कारागिरांसोबत गॉथिक आणि भारतीय शैली एकत्र केल्या. २००४ मध्ये युनेस्कोने याला जागतिक वारसा स्थळ म्हणून घेतले. तरीही हे केवळ संग्रहालय नाही; इथून दर काही मिनिटांनी गाड्या सुटतात."
+  },
+  "imgPos": { "now": "50% 45%", "old": "50% 50%" },
+  "sources": [
+    { "org": "UNESCO World Heritage Centre", "title": "Chhatrapati Shivaji Terminus (formerly Victoria Terminus)", "url": "https://whc.unesco.org/en/list/945", "kind": "official" },
+    { "org": "Central Railway, Indian Railways", "title": "Victoria Terminus History", "url": "https://cr.indianrailways.gov.in/view_section.jsp?lang=0&id=0,6,1974,1975,1980", "kind": "official" },
+    { "org": "Smarthistory", "title": "F. W. Stevens with Sitaram Khanderao and Madherao Janardhan: Chhatrapati Shivaji Terminus", "url": "https://smarthistory.org/shivaji-terminus-mumbai", "kind": "reference" }
+  ],
+  "credits": {
+    "now": { "author": "Sailko", "license": "CC BY 3.0", "url": "https://commons.wikimedia.org/wiki/File:Chhatrapati_shivaji_terminus,_esterno_01.jpg" },
+    "old": { "author": "Anonymousboii", "license": "CC0", "url": "https://commons.wikimedia.org/wiki/File:VictoriaTerminus1910.jpg" }
+  }
+}

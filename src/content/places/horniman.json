@@ -1,0 +1,88 @@
+{
+  "id": "horniman",
+  "number": 9,
+  "category": "public",
+  "era": "1872",
+  "oldDate": "1870s",
+  "lat": 18.932,
+  "lng": 72.8357,
+  "area": { "en": "Fort", "hi": "फोर्ट", "mr": "फोर्ट" },
+  "name": {
+    "en": "Horniman Circle Gardens",
+    "hi": "हॉर्निमन सर्कल गार्डन",
+    "mr": "हॉर्निमन सर्कल गार्डन"
+  },
+  "tagline": {
+    "en": "A shady garden that grew out of Bombay's first trading green.",
+    "hi": "एक छायादार बाग, जो बॉम्बे के पहले व्यापारिक मैदान से उगी।",
+    "mr": "बॉम्बेच्या पहिल्या व्यापारी मैदानातून उभारलेली सावलीदार बाग."
+  },
+  "intro": {
+    "en": "This circular garden was once Bombay Green, an open cotton market beside the old Fort. In the 1870s it was rebuilt as a planned business district around a garden.",
+    "hi": "यह गोल बाग कभी बॉम्बे ग्रीन थी, पुराने फोर्ट के पास कपास का खुला बाज़ार। 1870 के दशक में इसे बाग के चारों ओर बने नियोजित व्यापारिक इलाके में बदला गया।",
+    "mr": "हे गोल बाग कधी बॉम्बे ग्रीन होते, जुन्या फोर्टाजवळ कापसाचे मोकळे बाजार. १८७० च्या दशकात ते बागेभोवती नियोजित व्यापारी परिसरात रूपांतरित झाले."
+  },
+  "significance": {
+    "en": "Laid out between 1869 and 1872 as Elphinstone Circle, it is one of Mumbai's finest pieces of Victorian town planning. Banks and trading houses still ring the garden. It was renamed Horniman Circle after B. G. Horniman, editor of The Bombay Chronicle.",
+    "hi": "1869 से 1872 के बीच एल्फिन्स्टन सर्कल के रूप में बसाया गया यह मुंबई की बेहतरीन विक्टोरियन नगर-योजनाओं में से एक है। बैंक और व्यापारिक संस्थान आज भी बाग के चारों ओर हैं। द बॉम्बे क्रॉनिकल के संपादक बी. जी. हॉर्निमन के नाम पर इसका नाम हॉर्निमन सर्कल हुआ।",
+    "mr": "१८६९ ते १८७२ दरम्यान एल्फिन्स्टन सर्कल म्हणून वसवलेली ही मुंबईतील उत्कृष्ट व्हिक्टोरियन नगररचनांपैकी एक आहे. बँका व व्यापारी संस्था आजही बागेभोवती आहेत. द बॉम्बे क्रॉनिकलचे संपादक बी. जी. हॉर्निमन यांच्या नावावरून त्याचे नाव हॉर्निमन सर्कल झाले."
+  },
+  "facts": {
+    "en": [
+      "Bombay Green was once an open cotton market; the circular garden was laid out between 1869 and 1872.",
+      "Indian cotton merchants and share brokers once gathered under a banyan tree here, helping the Bombay Stock Exchange take root.",
+      "It was renamed Horniman Circle in 1947 after B. G. Horniman, editor of The Bombay Chronicle."
+    ],
+    "hi": [
+      "बॉम्बे ग्रीन कभी खुला कपास बाज़ार था; गोल बाग 1869 और 1872 के बीच बसाई गई।",
+      "भारतीय कपास व्यापारी और शेयर दलाल यहाँ एक बरगद के पेड़ के नीचे मिलते थे, जहाँ से बॉम्बे स्टॉक एक्सचेंज की नींव पड़ी।",
+      "1947 में द बॉम्बे क्रॉनिकल के संपादक बी. जी. हॉर्निमन के नाम पर इसका नाम हॉर्निमन सर्कल हुआ।"
+    ],
+    "mr": [
+      "बॉम्बे ग्रीन कधी मोकळे कापूस बाजार होते; गोल बाग १८६९ ते १८७२ दरम्यान वसवली गेली.",
+      "भारतीय कापूस व्यापारी व शेअर दलाल इथे एका वडाच्या झाडाखाली भेटत, जिथून बॉम्बे स्टॉक एक्सचेंजचा पाया पडला.",
+      "१९४७ मध्ये द बॉम्बे क्रॉनिकलचे संपादक बी. जी. हॉर्निमन यांच्या नावावरून त्याचे नाव हॉर्निमन सर्कल झाले."
+    ]
+  },
+  "timeline": [
+    {
+      "year": "1860s",
+      "text": {
+        "en": "The old Fort walls come down and Bombay Green is planned afresh.",
+        "hi": "पुरानी फोर्ट की दीवारें गिरती हैं और बॉम्बे ग्रीन की नई योजना बनती है।",
+        "mr": "जुन्या फोर्टच्या भिंती पडतात आणि बॉम्बे ग्रीनची नवी आखणी होते."
+      }
+    },
+    {
+      "year": "1872",
+      "text": {
+        "en": "Elphinstone Circle is completed.",
+        "hi": "एल्फिन्स्टन सर्कल पूरा होता है।",
+        "mr": "एल्फिन्स्टन सर्कल पूर्ण होते."
+      }
+    },
+    {
+      "year": "1947",
+      "text": {
+        "en": "The garden is renamed Horniman Circle.",
+        "hi": "बाग का नाम हॉर्निमन सर्कल होता है।",
+        "mr": "बागेचे नाव हॉर्निमन सर्कल होते."
+      }
+    }
+  ],
+  "audio": {
+    "en": "Once this was Bombay Green, a dusty open ground where cotton was bought and sold beside the old Fort. After the fort walls came down, the city re-planned the space as a circle of grand offices around a garden. Work ran from 1869 to 1872, and they called it Elphinstone Circle. Indian share brokers gathered under a banyan tree here, and the Bombay Stock Exchange grew from that world. In 1947 the garden was renamed Horniman Circle.",
+    "hi": "कभी यह बॉम्बे ग्रीन था, पुराने फोर्ट के पास धूल भरा खुला मैदान, जहाँ कपास खरीदा-बेचा जाता था। फोर्ट की दीवारें गिरने के बाद शहर ने इस जगह को बाग के चारों ओर बड़े दफ़्तरों के घेरे में बदल दिया। काम 1869 से 1872 तक चला, और इसे एल्फिन्स्टन सर्कल कहा गया। भारतीय शेयर दलाल यहाँ बरगद के पेड़ के नीचे जमा होते थे, और उसी दुनिया से बॉम्बे स्टॉक एक्सचेंज निकला। 1947 में बाग का नाम हॉर्निमन सर्कल हुआ।",
+    "mr": "कधी हे बॉम्बे ग्रीन होते, जुन्या फोर्टाजवळ कापूस विकला-विकत घेतला जाणारे धुळीचे मोकळे मैदान. फोर्टच्या भिंती पडल्यानंतर शहराने या जागेची बागेभोवती भव्य कार्यालयांच्या वर्तुळात नवी आखणी केली. काम १८६९ ते १८७२ चालले, आणि त्याला एल्फिन्स्टन सर्कल म्हटले. भारतीय शेअर दलाल इथे वडाच्या झाडाखाली जमत, आणि त्याच जगातून बॉम्बे स्टॉक एक्सचेंज उभे राहिले. १९४७ मध्ये बागेचे नाव हॉर्निमन सर्कल झाले."
+  },
+  "imgPos": { "now": "50% 55%", "old": "50% 55%" },
+  "sources": [
+    { "org": "Wikipedia", "title": "Horniman Circle Gardens", "url": "https://en.wikipedia.org/wiki/Horniman_Circle_Gardens", "kind": "reference" },
+    { "org": "Gateway House", "title": "Mumbai's Old Financial District Walk", "url": "https://www.gatewayhouse.in/wp-content/uploads/2019/02/Mumbais-old-financial-district-walk.pdf", "kind": "reference" },
+    { "org": "The Indian Express", "title": "All about Horniman Circle", "url": "https://indianexpress.com/article/lifestyle/destination-of-the-week/all-about-horniman-circle-the-mumbai-landmark-that-puzzled-vijay-deverakonda-10940746", "kind": "reference" }
+  ],
+  "credits": {
+    "now": { "author": "Kanad Sanyal", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Horniman_Circle,_Fort,_Mumbai.jpg" },
+    "old": { "author": "Unknown author", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Elphinstone_Circle,_Bombay_in_the_1870s_(2).jpg" }
+  }
+}

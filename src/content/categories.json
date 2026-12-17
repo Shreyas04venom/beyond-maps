@@ -1,0 +1,8 @@
+{
+  "monument": { "en": "Monuments", "hi": "स्मारक", "mr": "स्मारके", "color": "#d9a441" },
+  "architecture": { "en": "Architecture", "hi": "वास्तुकला", "mr": "वास्तुकला", "color": "#c96f4a" },
+  "museum": { "en": "Museums & art", "hi": "संग्रहालय और कला", "mr": "संग्रहालये व कला", "color": "#9a86b8" },
+  "public": { "en": "Gardens & squares", "hi": "बाग और चौक", "mr": "बाग व चौक", "color": "#93a86b" },
+  "market": { "en": "Markets & docks", "hi": "बाज़ार और बंदरगाह", "mr": "बाजार व बंदरगाह", "color": "#d98a5f" },
+  "sacred": { "en": "Sacred places", "hi": "धार्मिक स्थल", "mr": "धार्मिक स्थळे", "color": "#5ba7a0" }
+}

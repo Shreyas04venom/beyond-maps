@@ -1,0 +1,88 @@
+{
+  "id": "gateway",
+  "number": 2,
+  "category": "monument",
+  "era": "1924",
+  "oldDate": "c. 1930",
+  "lat": 18.922,
+  "lng": 72.8347,
+  "area": { "en": "Colaba", "hi": "कोलाबा", "mr": "कुलाबा" },
+  "name": {
+    "en": "Gateway of India",
+    "hi": "गेटवे ऑफ इंडिया",
+    "mr": "गेटवे ऑफ इंडिया"
+  },
+  "tagline": {
+    "en": "The arch built to welcome a king, and later to wave an empire goodbye.",
+    "hi": "एक मेहमान राजा के स्वागत का द्वार, जो बाद में साम्राज्य की विदाई बना।",
+    "mr": "एका राजाच्या स्वागताचा कमान, जो पुढे साम्राज्याचा निरोप ठरला."
+  },
+  "intro": {
+    "en": "On the harbour at Apollo Bunder, this basalt arch frames the sea and the crowds. It was completed in 1924 to mark the landing of King George V and Queen Mary.",
+    "hi": "अपोलो बंदर के तट पर खड़ा यह बेसाल्ट का मेहराब समुद्र और भीड़ को फ्रेम करता है। यह राजा जॉर्ज पंचम और रानी मैरी के आगमन की याद में 1924 में पूरा हुआ।",
+    "mr": "अपोलो बंदराच्या किनाऱ्यावर उभी ही बेसाल्टची कमान समुद्राला व गर्दीला चौकट देते. राजा जॉर्ज पंचम आणि राणी मेरी यांच्या आगमनाच्या स्मरणार्थ ती १९२४ मध्ये पूर्ण झाली."
+  },
+  "significance": {
+    "en": "Designed by George Wittet in the Indo-Saracenic style, the 26-metre Gateway mixes a Roman triumphal arch with Gujarati stonework. In 1948, the last British troops in India left through it, turning a symbol of empire into a symbol of departure.",
+    "hi": "जॉर्ज विटेट ने इंडो-सारासेनिक शैली में इसे डिज़ाइन किया। 26 मीटर ऊँचा यह गेटवे रोमन विजय-मेहराब और गुजराती पत्थर-कला को मिलाता है। 1948 में भारत में तैनात आखिरी ब्रिटिश सैनिक इसी से निकले, और साम्राज्य का यह प्रतीक विदाई का द्वार बन गया।",
+    "mr": "जॉर्ज विटेटने इंडो-सारासेनिक शैलीत याची रचना केली. २६ मीटर उंचीची ही कमान रोमन विजयकमान आणि गुजराती दगडीकाम एकत्र आणते. १९४८ मध्ये भारतातील शेवटचे ब्रिटिश सैन्य यातून बाहेर पडले, आणि साम्राज्याचे हे प्रतीक निरोपाचे दार ठरले."
+  },
+  "facts": {
+    "en": [
+      "The royal landing took place in 1911, but the Gateway then existed only as a temporary cardboard structure.",
+      "It is built of yellow basalt and stands about 26 metres (85 feet) high.",
+      "The last British unit to leave India, the 1st Battalion of the Somerset Light Infantry, marched through it on 28 February 1948."
+    ],
+    "hi": [
+      "शाही आगमन 1911 में हुआ था, लेकिन तब गेटवे केवल कार्डबोर्ड की एक अस्थायी संरचना थी।",
+      "यह पीले बेसाल्ट पत्थर से बना है और लगभग 26 मीटर (85 फीट) ऊँचा है।",
+      "भारत छोड़ने वाली आखिरी ब्रिटिश टुकड़ी, सोमरसेट लाइट इन्फैंट्री की पहली बटालियन, 28 फरवरी 1948 को इसी से गुज़री।"
+    ],
+    "mr": [
+      "राजांचे आगमन १९११ मध्ये झाले, पण तेव्हा गेटवे केवळ कार्डबोर्डची तात्पुरती रचना होती.",
+      "ते पिवळ्या बेसाल्ट दगडाचे असून सुमारे २६ मीटर (८५ फूट) उंच आहे.",
+      "भारत सोडणारे शेवटचे ब्रिटिश सैन्य, सोमरसेट लाइट इन्फंट्रीची पहिली बटालियन, २८ फेब्रुवारी १९४८ रोजी यातून गेले."
+    ]
+  },
+  "timeline": [
+    {
+      "year": "1911",
+      "text": {
+        "en": "King George V and Queen Mary land at Apollo Bunder.",
+        "hi": "राजा जॉर्ज पंचम और रानी मैरी अपोलो बंदर पर उतरते हैं।",
+        "mr": "राजा जॉर्ज पंचम आणि राणी मेरी अपोलो बंदरावर उतरतात."
+      }
+    },
+    {
+      "year": "1924",
+      "text": {
+        "en": "The Gateway opens to the public on 4 December.",
+        "hi": "4 दिसंबर को गेटवे आम लोगों के लिए खुलता है।",
+        "mr": "४ डिसेंबरला गेटवे सर्वांसाठी खुलतो."
+      }
+    },
+    {
+      "year": "1948",
+      "text": {
+        "en": "The last British troops in India march out through the arch on 28 February.",
+        "hi": "28 फरवरी को भारत में तैनात आखिरी ब्रिटिश सैनिक इसी रास्ते से निकलते हैं।",
+        "mr": "२८ फेब्रुवारीला भारतातील शेवटचे ब्रिटिश सैन्य याच वाटेने बाहेर पडते."
+      }
+    }
+  ],
+  "audio": {
+    "en": "At Apollo Bunder, the Arabian Sea meets a city that has always looked outward. The Gateway of India was completed in 1924 to mark the landing of King George the Fifth and Queen Mary. Architect George Wittet blended a Roman triumphal arch with Gujarati stonework, all in yellow basalt. In 1948, the last British troops in India marched through this arch to their ships. The gateway built to welcome an empire became the doorway to its departure.",
+    "hi": "अपोलो बंदर पर अरब सागर उस शहर से मिलता है जो हमेशा बाहर की ओर देखता आया है। गेटवे ऑफ इंडिया 1924 में राजा जॉर्ज पंचम और रानी मैरी के आगमन की याद में पूरा हुआ। वास्तुकार जॉर्ज विटेट ने रोमन विजय-मेहराब और गुजराती पत्थर-कला को पीले बेसाल्ट में ढाला। 1948 में भारत के आखिरी ब्रिटिश सैनिक इसी मेहराब से होकर अपने जहाज़ों तक गए। साम्राज्य के स्वागत का यह द्वार उसकी विदाई का रास्ता बन गया।",
+    "mr": "अपोलो बंदरावर अरबी समुद्र अशा शहराला भेटतो जो नेहमी बाहेरच्या दिशेने पाहत आला आहे. गेटवे ऑफ इंडिया १९२४ मध्ये राजा जॉर्ज पंचम आणि राणी मेरी यांच्या आगमनाच्या स्मरणार्थ पूर्ण झाले. वास्तुविशारद जॉर्ज विटेटने रोमन विजयकमान आणि गुजराती दगडीकाम पिवळ्या बेसाल्टमध्ये साकारले. १९४८ मध्ये भारतातील शेवटचे ब्रिटिश सैन्य याच कमानीतून आपल्या जहाजांकडे गेले. साम्राज्याच्या स्वागतासाठी बांधलेले हे दार त्याच्या निरोपाचा मार्ग ठरले."
+  },
+  "imgPos": { "now": "50% 50%", "old": "50% 45%" },
+  "sources": [
+    { "org": "Encyclopaedia Britannica", "title": "Gateway of India", "url": "https://www.britannica.com/topic/Gateway-of-India", "kind": "reference" },
+    { "org": "Mumbai City District", "title": "Gateway of India", "url": "https://mumbaicity.gov.in/en/tourist-place/gateway-of-india", "kind": "official" },
+    { "org": "CyArk", "title": "Gateway of India: 3D Virtual Tour", "url": "https://www.cyark.org/projects/gateway-of-india", "kind": "archive" }
+  ],
+  "credits": {
+    "now": { "author": "SriSriChinmaya", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Gateway_of_India_in_the_evening,_Mumbai,_India.jpg" },
+    "old": { "author": "Unknown author", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:The_Gateway_and_the_Taj_Hotel_next_to_it;_photo_c.1930.jpg" }
+  }
+}

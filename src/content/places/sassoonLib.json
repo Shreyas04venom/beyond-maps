@@ -1,0 +1,88 @@
+{
+  "id": "sassoonLib",
+  "number": 12,
+  "category": "architecture",
+  "era": "1870",
+  "oldDate": "c. 1900",
+  "lat": 18.9277,
+  "lng": 72.8312,
+  "area": { "en": "Kala Ghoda", "hi": "काला घोड़ा", "mr": "काळा घोडा" },
+  "name": {
+    "en": "David Sassoon Library & Reading Room",
+    "hi": "डेविड ससून लाइब्रेरी और रीडिंग रूम",
+    "mr": "डेव्हिड ससून लायब्ररी व वाचनालय"
+  },
+  "tagline": {
+    "en": "A library begun by twelve mechanics, open to the city since 1870.",
+    "hi": "बारह मैकेनिकों द्वारा शुरू की गई लाइब्रेरी, 1870 से शहर के लिए खुली।",
+    "mr": "बारा यंत्रमाग कामगारांनी सुरू केलेली लायब्ररी, १८७० पासून शहरासाठी खुली."
+  },
+  "intro": {
+    "en": "With striped arches and a clock set in a steep gable, the David Sassoon Library has watched over Kala Ghoda since 1870. It grew from a Mechanics' Institution started in 1847 by twelve employees of the Mint and Dockyard.",
+    "hi": "धारीदार मेहराबों और ऊँची छत में लगी घड़ी के साथ डेविड ससून लाइब्रेरी 1870 से काला घोड़ा पर खड़ी है। इसकी शुरुआत 1847 में टकसाल और डॉकयार्ड के बारह कर्मचारियों द्वारा शुरू किए गए मैकेनिक्स इंस्टीट्यूशन से हुई।",
+    "mr": "पट्टेदार कमानी व उंच भिंतीवरील घड्याळासह डेव्हिड ससून लायब्ररी १८७० पासून काळा घोडा येथे उभी आहे. १८४७ मध्ये टाकसाळ व डॉकयार्डच्या बारा कर्मचाऱ्यांनी सुरू केलेल्या मेकॅनिक्स इन्स्टिट्यूशनपासून तिची सुरुवात झाली."
+  },
+  "significance": {
+    "en": "David Sassoon gave Rs 60,000 towards the building, and the government paid the rest. Architects J. Campbell and D. E. Gosling designed the Venetian Gothic building in yellow Malad stone. It is still a working library and reading room.",
+    "hi": "डेविड ससून ने इमारत के लिए 60,000 रुपये दिए और बाकी सरकार ने दिया। वास्तुकार जे. कैंपबेल और डी. ई. गॉसलिंग ने पीले मालाड पत्थर में यह वेनिस गॉथिक इमारत बनाई। यह आज भी एक चालू लाइब्रेरी और वाचनालय है।",
+    "mr": "डेव्हिड ससून यांनी इमारतीसाठी ६०,००० रुपये दिले आणि उर्वरित सरकारने दिले. वास्तुविशारद जे. कॅम्पबेल व डी. ई. गॉसलिंग यांनी पिवळ्या मालाड दगडात ही व्हेनिस गॉथिक इमारत बांधली. आजही ती चालू लायब्ररी व वाचनालय आहे."
+  },
+  "facts": {
+    "en": [
+      "The Mechanics' Institution was started in 1847 to offer technical classes and lectures to adults.",
+      "A carved head of David Sassoon sits above the entrance, and Minton floor tiles greet readers inside.",
+      "It stands opposite the Kala Ghoda art district and remains a working library and reading room."
+    ],
+    "hi": [
+      "मैकेनिक्स इंस्टीट्यूशन 1847 में वयस्कों के लिए तकनीकी कक्षाएँ और भाषण शुरू करने के लिए बनाया गया था।",
+      "प्रवेश-द्वार के ऊपर डेविड ससून की तराशी हुई प्रतिमा है, और अंदर पाठकों का स्वागत मिंटन टाइल्स करती हैं।",
+      "यह काला घोड़ा कला क्षेत्र के सामने है और आज भी एक चालू लाइब्रेरी और वाचनालय है।"
+    ],
+    "mr": [
+      "मेकॅनिक्स इन्स्टिट्यूशन १८४७ मध्ये प्रौढांसाठी तांत्रिक वर्ग व व्याख्याने सुरू करण्यासाठी काढले गेले.",
+      "प्रवेशद्वारावर डेव्हिड ससून यांचे कोरलेले शिर आहे, आणि आत वाचकांचे स्वागत मिंटन टाइल्स करतात.",
+      "ते काळा घोडा कला परिसरासमोर आहे आणि आजही कार्यरत लायब्ररी व वाचनालय आहे."
+    ]
+  },
+  "timeline": [
+    {
+      "year": "1847",
+      "text": {
+        "en": "Twelve employees of the Mint and Dockyard start a Mechanics' Institution.",
+        "hi": "टकसाल और डॉकयार्ड के बारह कर्मचारी मैकेनिक्स इंस्टीट्यूशन शुरू करते हैं।",
+        "mr": "टाकसाळ व डॉकयार्डचे बारा कर्मचारी मेकॅनिक्स इन्स्टिट्यूशन सुरू करतात."
+      }
+    },
+    {
+      "year": "1870",
+      "text": {
+        "en": "The library building opens on Rampart Row.",
+        "hi": "रैम्पार्ट रो पर लाइब्रेरी की इमारत खुलती है।",
+        "mr": "रॅम्पार्ट रोवर लायब्ररीची इमारत उघडते."
+      }
+    },
+    {
+      "year": "Now",
+      "text": {
+        "en": "The library still serves readers beside the Kala Ghoda art district.",
+        "hi": "लाइब्रेरी आज भी काला घोड़ा कला क्षेत्र के पास पाठकों की सेवा करती है।",
+        "mr": "लायब्ररी आजही काळा घोडा कला परिसराजवळ वाचकांची सेवा करते."
+      }
+    }
+  ],
+  "audio": {
+    "en": "The David Sassoon Library began with twelve mechanics. In 1847, employees of the Bombay Mint and the Dockyard started a Mechanics' Institution to teach adults and host lectures. Philanthropist David Sassoon gave sixty thousand rupees towards this building, which opened in 1870. Architects J. Campbell and D. E. Gosling designed it in yellow Malad stone, with striped arches and a steep gable. Above the door is a carved head of Sassoon. More than a century and a half later, it is still a working library.",
+    "hi": "डेविड ससून लाइब्रेरी की शुरुआत बारह मैकेनिकों से हुई। 1847 में बॉम्बे टकसाल और डॉकयार्ड के कर्मचारियों ने वयस्कों को पढ़ाने और भाषण कराने के लिए मैकेनिक्स इंस्टीट्यूशन शुरू किया। समाजसेवी डेविड ससून ने इस इमारत के लिए साठ हज़ार रुपये दिए, जो 1870 में खुली। वास्तुकार जे. कैंपबेल और डी. ई. गॉसलिंग ने इसे पीले मालाड पत्थर में बनाया, धारीदार मेहराबों और ऊँची छत के साथ। द्वार के ऊपर ससून की तराशी हुई प्रतिमा है। डेढ़ सदी से अधिक बाद भी यह एक चालू लाइब्रेरी है।",
+    "mr": "डेव्हिड ससून लायब्ररीची सुरुवात बारा यंत्रमाग कामगारांपासून झाली. १८४७ मध्ये बॉम्बे टाकसाळ व डॉकयार्डच्या कर्मचाऱ्यांनी प्रौढांना शिकवण्यासाठी व व्याख्याने घेण्यासाठी मेकॅनिक्स इन्स्टिट्यूशन सुरू केले. समाजसेवक डेव्हिड ससून यांनी या इमारतीसाठी साठ हजार रुपये दिले, ती १८७० मध्ये उघडली. वास्तुविशारद जे. कॅम्पबेल व डी. ई. गॉसलिंग यांनी ती पिवळ्या मालाड दगडात, पट्टेदार कमानी व उंच भिंतीसह बांधली. दारावर ससून यांचे कोरलेले शिर आहे. दीड शतकाहून अधिक काळानंतरही ती कार्यरत लायब्ररी आहे."
+  },
+  "imgPos": { "now": "50% 48%", "old": "50% 50%" },
+  "sources": [
+    { "org": "Wikipedia", "title": "David Sassoon Library", "url": "https://en.wikipedia.org/wiki/David_Sassoon_Library", "kind": "reference" },
+    { "org": "The Victorian Web", "title": "David Sassoon Library, Mumbai", "url": "https://victorianweb.org/art/architecture/gothicrevival/18.html", "kind": "reference" },
+    { "org": "TIFR: Bombay Pages", "title": "David Sassoon Library", "url": "https://theory.tifr.res.in/bombay/architecture/building/sassoon-library.html", "kind": "reference" }
+  ],
+  "credits": {
+    "now": { "author": "Timothy A. Gonsalves", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Front_David_Sassoon_Library_Mumbai_Jul25_A7CR_05969.jpg" },
+    "old": { "author": "Clifton & Co.", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Elphinstone_College_and_Sassoon_Library_in_Bombay.jpg" }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "museum",
+  "number": 4,
+  "category": "museum",
+  "era": "1922",
+  "oldDate": "c. 1915",
+  "lat": 18.9268,
+  "lng": 72.8317,
+  "area": { "en": "Kala Ghoda", "hi": "काला घोड़ा", "mr": "काळा घोडा" },
+  "name": {
+    "en": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
+    "hi": "छत्रपती शिवाजी महाराज वास्तु संग्रहालय",
+    "mr": "छत्रपती शिवाजी महाराज वास्तू संग्रहालय"
+  },
+  "tagline": {
+    "en": "A museum built by the people of Bombay, for the people of Bombay.",
+    "hi": "बॉम्बे के लोगों द्वारा, बॉम्बे के लोगों के लिए बना संग्रहालय।",
+    "mr": "बॉम्बेच्या लोकांनी, बॉम्बेच्या लोकांसाठी उभारलेले संग्रहालय."
+  },
+  "intro": {
+    "en": "The Prince of Wales Museum opened in 1922 in a domed Indo-Saracenic building designed by George Wittet. Today it holds more than 70,000 objects, from Indus Valley seals to Indian miniature paintings.",
+    "hi": "प्रिंस ऑफ वेल्स म्यूज़ियम 1922 में जॉर्ज विटेट के डिज़ाइन किए गए गुंबददार इंडो-सारासेनिक भवन में खुला। आज यहाँ सिंधु घाटी की मुहरों से भारतीय लघु चित्रों तक 70,000 से अधिक वस्तुएँ हैं।",
+    "mr": "प्रिन्स ऑफ वेल्स म्युझियम १९२२ मध्ये जॉर्ज विटेटने रचलेल्या घुमटयुक्त इंडो-सारासेनिक इमारतीत उघडले. आज इथे सिंधू संस्कृतीच्या मुद्रांपासून भारतीय लघुचित्रांपर्यंत ७०,००० हून अधिक वस्तू आहेत."
+  },
+  "significance": {
+    "en": "Citizens and the government funded the museum to mark the 1905 visit of the Prince of Wales. The building was completed in 1914 and first served as a military hospital before opening as a museum in 1922. It was later renamed Chhatrapati Shivaji Maharaj Vastu Sangrahalaya.",
+    "hi": "नागरिकों और सरकार ने 1905 में प्रिंस ऑफ वेल्स की यात्रा की याद में यह संग्रहालय बनवाया। भवन 1914 में पूरा हुआ और 1922 में संग्रहालय खुलने से पहले उसमें सैन्य अस्पताल चला। बाद में इसका नाम छत्रपती शिवाजी महाराज वास्तु संग्रहालय हुआ।",
+    "mr": "नागरिक व सरकार यांनी १९०५ मधील प्रिन्स ऑफ वेल्स यांच्या भेटीच्या स्मरणार्थ हे संग्रहालय उभारले. इमारत १९१४ मध्ये पूर्ण झाली आणि १९२२ मध्ये संग्रहालय सुरू होण्यापूर्वी ती लष्करी रुग्णालय म्हणून वापरली गेली. नंतर त्याचे नाव छत्रपती शिवाजी महाराज वास्तू संग्रहालय झाले."
+  },
+  "facts": {
+    "en": [
+      "The dome takes inspiration from the Gol Gumbaz in Bijapur, and its finial from the Taj Mahal in Agra.",
+      "The building was ready in 1914, but it first served as a military hospital and for exhibitions before opening as a museum in 1922.",
+      "It opened to the public on 10 January 1922 and is now one of India's leading art and history museums."
+    ],
+    "hi": [
+      "इसका गुंबद बीजापुर के गोल गुंबद से प्रेरित है, और शिखर आगरा के ताज महल से।",
+      "भवन 1914 में तैयार था, लेकिन 1922 में संग्रहालय खुलने से पहले यहाँ सैन्य अस्पताल और प्रदर्शनियाँ लगीं।",
+      "यह 10 जनवरी 1922 को आम लोगों के लिए खुला और आज भारत के प्रमुख कला और इतिहास संग्रहालयों में से एक है।"
+    ],
+    "mr": [
+      "याचा घुमट बीजापूरच्या गोल गुंबदातून आणि कळस आग्राच्या ताज महालातून प्रेरित आहे.",
+      "इमारत १९१४ मध्ये तयार होती, पण १९२२ मध्ये संग्रहालय उघडण्यापूर्वी तिथे लष्करी रुग्णालय व प्रदर्शने भरली.",
+      "ते १० जानेवारी १९२२ रोजी सर्वांसाठी उघडले आणि आज भारतातील प्रमुख कला व इतिहास संग्रहालयांपैकी एक आहे."
+    ]
+  },
+  "timeline": [
+    {
+      "year": "1905",
+      "text": {
+        "en": "The Prince of Wales lays the foundation stone on 11 November.",
+        "hi": "11 नवंबर को प्रिंस ऑफ वेल्स नींव का पत्थर रखते हैं।",
+        "mr": "११ नोव्हेंबरला प्रिन्स ऑफ वेल्स पायाभरणी करतात."
+      }
+    },
+    {
+      "year": "1914",
+      "text": {
+        "en": "The museum building is completed.",
+        "hi": "संग्रहालय की इमारत पूरी होती है।",
+        "mr": "संग्रहालयाची इमारत पूर्ण होते."
+      }
+    },
+    {
+      "year": "1922",
+      "text": {
+        "en": "The museum opens to the public on 10 January.",
+        "hi": "10 जनवरी को संग्रहालय आम लोगों के लिए खुलता है।",
+        "mr": "१० जानेवारीला संग्रहालय सर्वांसाठी उघडते."
+      }
+    }
+  ],
+  "audio": {
+    "en": "The Prince of Wales Museum opened in 1922, but the idea belonged to the citizens of Bombay. They raised funds with the government to build this domed palace of art, designed by George Wittet. The building was finished in 1914 and first served as a military hospital. Today, as Chhatrapati Shivaji Maharaj Vastu Sangrahalaya, it cares for over seventy thousand objects, from Indus Valley seals to miniature paintings.",
+    "hi": "प्रिंस ऑफ वेल्स म्यूज़ियम 1922 में खुला, लेकिन इसका सपना बॉम्बे के नागरिकों का था। उन्होंने सरकार के साथ मिलकर धन जुटाया और जॉर्ज विटेट का डिज़ाइन किया हुआ यह गुंबददार कला-महल बनवाया। इमारत 1914 में पूरी हुई और पहले यहाँ सैन्य अस्पताल चला। आज छत्रपती शिवाजी महाराज वास्तु संग्रहालय के रूप में यह सिंधु घाटी की मुहरों से लेकर लघु चित्रों तक सत्तर हज़ार से अधिक वस्तुओं की देखभाल करता है।",
+    "mr": "प्रिन्स ऑफ वेल्स म्युझियम १९२२ मध्ये उघडले, पण त्याची कल्पना बॉम्बेच्या नागरिकांची होती. त्यांनी सरकारसोबत निधी उभारला आणि जॉर्ज विटेटने रचलेला हा घुमटयुक्त कलामहाल बांधला. इमारत १९१४ मध्ये पूर्ण झाली आणि सुरुवातीला तिथे लष्करी रुग्णालय भरले. आज छत्रपती शिवाजी महाराज वास्तू संग्रहालय म्हणून ते सिंधू संस्कृतीच्या मुद्रांपासून लघुचित्रांपर्यंत सत्तर हजाराहून अधिक वस्तूंची निगा राखते."
+  },
+  "imgPos": { "now": "50% 55%", "old": "50% 50%" },
+  "sources": [
+    { "org": "CSMVS", "title": "History", "url": "https://csmvs.in/history", "kind": "official" },
+    { "org": "Encyclopaedia Britannica", "title": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya", "url": "https://www.britannica.com/topic/Chhatrapati-Shivaji-Maharaj-Vastu-Sangrahalaya", "kind": "reference" },
+    { "org": "Press Information Bureau", "title": "Centenary of CSMVS", "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=1788923", "kind": "official" }
+  ],
+  "credits": {
+    "now": { "author": "Anoop Ravi", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Chhatrapati_Shivaji_Maharaj_Vastu_Sangrahalaya.jpg" },
+    "old": { "author": "Paper Jewels", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Bombay_-_The_Museum.jpg" }
+  }
+}
